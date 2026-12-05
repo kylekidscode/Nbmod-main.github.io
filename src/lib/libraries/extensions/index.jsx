@@ -1179,7 +1179,7 @@ const menuItems = [
       description: 'Math blocks that work on infinitely large integers (no decimals).',
       iconURL: 'https://extensions.turbowarp.org/images/Skyhigh173/bigint.svg',
       credits: 'Skyhigh173',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'math'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
@@ -1267,7 +1267,7 @@ const menuItems = [
       description: 'Advanced rendering capabilities.',
       iconURL: 'https://extensions.turbowarp.org/images/obviousAlexC/penPlus.svg',
       credits: 'ObviousAlexC and Pen-Group',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'graphics'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
@@ -1543,7 +1543,7 @@ const menuItems = [
       description: 'Adds more sound-related blocks.',
       iconURL: 'https://extensions.turbowarp.org/images/Lily/SoundExpanded.svg',
       credits: 'LilyMakesThings',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'noisemaker'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
@@ -2616,7 +2616,7 @@ const menuItems = [
         extensionId: 'https://extensions.penguinmod.com/extensions/TheShovel/oneko.js',
         iconURL: 'https://extensions.penguinmod.com/images/TheShovel/thumbnail-oneko.avif',
         credits: 'TheShovel',
-		tags: ['penguinmod'],
+		tags: ['penguinmod', 'jokes'],
 		insetIconURL: penguinmodIcon,
 		customInsetColor: '#00c3ff',
         featured: true
@@ -2960,7 +2960,7 @@ const menuItems = [
         credits: 'MubiLop',
         insetIconURL: penguinmodIcon,
 		customInsetColor: '#00c3ff',
-        tags: ['penguinmod'],
+        tags: ['penguinmod', 'math'],
 		featured: true
     },
     {
@@ -2982,7 +2982,7 @@ const menuItems = [
         credits: 'qxsck',
         insetIconURL: penguinmodIcon,
 		customInsetColor: '#00c3ff',
-        tags: ['penguinmod'],
+        tags: ['penguinmod', 'math'],
 		featured: true
     },
     {
@@ -3697,7 +3697,7 @@ const menuItems = [
       credits: 'SharkPool, Drago Cuven, 0znzw',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Files-Expanded.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Files-Expanded.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'datamgmt'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -4028,7 +4028,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/More-Operators.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/More-Operators.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'math'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -4228,7 +4228,7 @@ const menuItems = [
         iconURL: 'https://extensions.arkide.site/images/Ark/storemystuff.png',
 		insetIconURL: arkideIcon,
 		customInsetColor: '#5900FF',
-        tags: ['arkide'],
+        tags: ['arkide', 'datamgmt'],
         description: 'Another varible storage extension but the server is running on the centeral ArkIDE server instead.',
         featured: true
     },
@@ -4445,7 +4445,7 @@ const menuItems = [
 {
         name: 'Site Runtime',
         extensionId: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/extensions/webextension.js',
-        tags: ['dinosaurmod'],
+        tags: ['dinosaurmod', 'datamgmt'],
 		insetIconURL: dinosaurmodIcon,
 		customInsetColor: '#80f41a',
         iconURL: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/site-runtime.png',
@@ -4604,7 +4604,7 @@ const menuItems = [
         iconURL: 'https://github.com/Snail-IDE/snail-ide.github.io/blob/develop/src/lib/libraries/extensions/urlinfo/urlinfo.png?raw=true',
 		insetIconURL: snailideIcon,
 		customInsetColor: '#cc00ff',
-        tags: ['snailide'],
+        tags: ['snailide', 'datamgmt'],
         credits: 'redspacecat',
         description: 'Get information about the URL',
         featured: true
@@ -4615,7 +4615,7 @@ const menuItems = [
         iconURL: 'https://github.com/Snail-IDE/snail-ide.github.io/blob/develop/src/lib/libraries/extensions/browserandosinfo/browserandosinfo.png?raw=true',
 	    insetIconURL: snailideIcon,
 		customInsetColor: '#cc00ff',
-        tags: ['snailide'],
+        tags: ['snailide', 'datamgmt'],
         credits: 'redspacecat',
         description: 'Get information about the user\'s browser and operating system',
         featured: true
@@ -4690,7 +4690,7 @@ const menuItems = [
         iconURL: blocklyIconURL,
 		customInsetColor: '#cc00ff',
         collaborator: 'Google',
-        tags: ['snailide'],
+        tags: ['snailide', 'math'],
 		insetIconURL: snailideIcon,
         description: "Blockly math blocks.",
         featured: true
@@ -4764,7 +4764,7 @@ const menuItems = [
         extensionId: 'https://extensions.turbowarp.org/mathematics.js',
         iconURL: require('../Extensionsandthumbnails/mathematics.png'),
         insetIconURL: unknownsmallicon,
-        tags: ['cb'],
+        tags: ['cb', 'math'],
         description: 'More advanced math.',
         collaborator: 'ConiBlocks',
         featured: true
@@ -4785,7 +4785,7 @@ const menuItems = [
         iconURL: require('../Extensionsandthumbnails/musicplus.svg'),
         insetIconURL: ziploxIcon,
 		customInsetColor: '#C9A78C',
-        tags: ['ziplox'],
+        tags: ['ziplox', 'noisemaker'],
         description: 'Utilizes the Oscillator extension from SharkPool and the default Scratch 3 extension to create an expansion for the Music category.',
         collaborator: 'Ziplox',
         featured: true
@@ -4796,7 +4796,7 @@ const menuItems = [
         iconURL: require('../Extensionsandthumbnails/blockdates.svg'),
         insetIconURL: ziploxIcon,
 		customInsetColor: '#C9A78C',
-        tags: ['ziplox'],
+        tags: ['ziplox', 'jokes'],
         description: "Welp, blocks have feelings now. Let's see if this becomes a disaster or not.",
         collaborator: 'Ziplox',
         featured: true
@@ -4886,7 +4886,7 @@ const menuItems = [
 	customInsetColor: '#4197FF',
     description: 'Speak to your projects!',
     featured: true,
-    tags: ['cattymod', 'microphone'],
+    tags: ['cattymod', 'noisemaker'],
     credits: 'Noahscratch493'
 },
 {
@@ -4897,7 +4897,7 @@ const menuItems = [
 	customInsetColor: '#4197FF',
     description: 'Record your voice in CattyMod!',
     featured: true,
-    tags: ['cattymod', 'microphone'],
+    tags: ['cattymod', 'noisemaker'],
     credits: 'Noahscratch493'
 },
 {
@@ -5150,7 +5150,7 @@ const menuItems = [
 		iconURL: defaultExtensionIcon,
         credits: 'scratch_craft_2',
 		insetIconURL: dashblocksIcon,
-        tags: ['dash'],
+        tags: ['dash', 'datamgmt'],
 		customInsetColor: '#F98947',
 		featured: true
     },
@@ -5195,7 +5195,7 @@ const menuItems = [
         iconURL: 'https://dashblocks.org/extensions/static/images/shaman2016/JavaScriptRunner.svg',
         credits: 'polzovatel_8787 and DBDev-IT',
 		insetIconURL: dashblocksIcon,
-        tags: ['dash'],
+        tags: ['dash', 'programminglanguage'],
 		customInsetColor: '#F98947',
 		featured: true
     },
@@ -5372,7 +5372,7 @@ const menuItems = [
         extensionId: 'https://extensions.mistium.com/featured/Python.js',
         credits: 'Mistium',
         iconURL: 'https://raw.githubusercontent.com/Mistium/extensions.mistium/main/images/Python.png',
-        tags: ['mistwarp'],
+        tags: ['mistwarp', 'programminglanguage'],
 		insetIconURL: mistwarpIcon,
 		customInsetColor: '#D399E5',
         description: 'Run python with piodide.',
@@ -5799,7 +5799,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['ow'],
+        tags: ['ow', 'programminglanguage'],
         extDeveloper: 'Yesshape'
 	},
     {    // CapivaraMod 
@@ -5821,7 +5821,7 @@ const menuItems = [
         insetIconURL: capivaramodinsetIcon,
         customInsetColor: '#638528',
         featured: true,
-        tags: ['capivara'],
+        tags: ['capivara', 'jokes'],
         extDeveloper: 'CapivaraMod'
     },
     {
@@ -6907,7 +6907,7 @@ const menuItems = [
         extensionId: 'https://m.ccw.site/user_projects_assets/543cba7bb0bf353516090403e539482f.js',
         iconURL: 'https://m.ccw.site/works-covers/fd22effb-1fd0-4363-90ef-9589caf75806.png',
         credits: '往昔余庆',
-        tags: ['gandiide'],
+        tags: ['gandiide', 'jokes'],
 		insetIconURL: ccwIcon,
         customInsetColor: '#1C1B25',
         description: 'Fully compatible with a normal Scratch I guess.',
@@ -7269,7 +7269,7 @@ const menuItems = [
         name: '舞台覆盖层',
         extensionId: 'https://rw-extensions.pages.dev/cy-scr-ext-hub/extend/files/ext_1784452834796_4a88q81vq_舞台覆盖层.js',
         iconURL: 'https://rw-extensions.pages.dev/cy-scr-ext-hub/extend/covers/ext_1784452834796_4a88q81vq_舞台覆盖层.png',
-        description: 'A stage overlay extension generated with DeepSeek. It adds an overlay above all sprites on the stage without interfering with clicks. Its color and opacity can be customized. RGB color values range from 0 to 255, and opacity ranges from 0 to 100.',
+        description: 'A stage overlay extension generated with DeepSeek. It adds an overlay above all sprites on the stage without interfering with clicks. Its color and opacity can be customized. RGB color values range from 0 to 255 and opacity ranges from 0 to 100.',
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
@@ -7636,7 +7636,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: Aftercodeicon,
         featured: true,
-        tags: ['ac'],
+        tags: ['ac', 'graphics'],
         extDeveloper: 'katboizz'
     },
     {
@@ -7757,7 +7757,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7768,7 +7768,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7779,7 +7779,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7790,7 +7790,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7801,7 +7801,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7812,7 +7812,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7823,7 +7823,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7834,7 +7834,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7845,7 +7845,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7856,7 +7856,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7867,7 +7867,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7878,7 +7878,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7889,7 +7889,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7900,7 +7900,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'hardware', 'iot'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7911,7 +7911,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'graphics'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7966,7 +7966,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'math'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -7988,7 +7988,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: unknownsmallicon,
         featured: true,
-        tags: ['crispstrobe'],
+        tags: ['crispstrobe', 'math'],
         extDeveloper: 'CrispStrobe'
     },
     {
@@ -8150,7 +8150,7 @@ const menuItems = [
                 id="mw.turboshare.embedWindowsv2.description"
             />
         ),
-        tags: ['othermods'],
+        tags: ['othermods', 'datamgmt'],
         featured: true
     },
     {
@@ -8171,7 +8171,7 @@ const menuItems = [
                 id="mw.turboshare.turboforge.description"
             />
         ),
-        tags: ['othermods'],
+        tags: ['othermods', 'ai'],
         featured: true
     },
     {
@@ -8192,7 +8192,7 @@ const menuItems = [
                 id="mw.turboshare.beabeaCodingAgent.description"
             />
         ),
-        tags: ['othermods'],
+        tags: ['othermods', 'ai'],
         featured: true	
 	},
 	{    // turbowarp plus 
@@ -8777,7 +8777,7 @@ const menuItems = [
         insetIconURL: unknownsmallicon,
         description: 'Send prompts to local or remote Ollama AI models and customize system messages.',
         featured: true,
-        tags: ['allay']
+        tags: ['allay', 'ai']
     },
     {
         name: 'Simple Hashing',
@@ -8920,7 +8920,7 @@ const menuItems = [
         tags: ['gvbvdxxmod'],
         credits: 'Gvbvdxx'
 	},
-	{    // others
+	{    // others & preloads
         name: 'App Utilities',
         extensionId: 'appmaker',
         iconURL: appMakerIconURL,
@@ -9264,7 +9264,7 @@ const menuItems = [
 	{
         name: 'Wemo',
         extensionId: 'wemo',
-        tags: ['cognimates', 'othermods'],
+        tags: ['cognimates', 'othermods', 'iot'],
 		isNew: false,
         iconURL: require('../extensions/cognimates/wemo_ext.png'),
 		collaborator: 'Cognimates',
@@ -9415,7 +9415,7 @@ const menuItems = [
 	{
 		    name: 'CloudLink Ω',
             extensionId: 'https://snail-ide.js.org/clomega.js',
-            tags: ['penguinmod', 'turbowarp'],
+            tags: ['othermods'],
             iconURL: clomegaIcon,
             description: 'Register and login to accounts via Cloud Link 5 (WIP Extension!!!)',
             featured: true,
@@ -9425,7 +9425,7 @@ const menuItems = [
         {
             name: 'CloudLink 5',
             extensionId: 'https://snail-ide.js.org/cl5.js',
-            tags: ['penguinmod', 'turbowarp'],
+            tags: ['othermods'],
             insetIconURL: cloudlinkIcon,
             iconURL: clfiveIcon,
             description: 'A powerful websocket extension for Scratch with account systems, and much more to offer. (WIP Extension!!!)',
@@ -9662,7 +9662,7 @@ const menuItems = [
         extensionId: 'https://bludisanlemon.github.io/lemons-gallery/extensions/Lemon/bluetooth.js',
         credits: 'BludIsAnLemon',
         iconURL: 'https://bludisanlemon.github.io/lemons-gallery/images/Lemon/bluetooth.png',
-        tags: ['othermods', 'Lemons Gallery'],
+        tags: ['othermods', 'Lemons Gallery', 'datamgmt'],
         description: "Allows you to send out bluetooth requests to nearby bluetooth devices.",
         internetConnectionRequired: false,
         featured: true
@@ -10841,7 +10841,7 @@ const menuItems = [
         extensionId: 'ZiploxExtensionLibrary',
         iconURL: ziploxextgalleryicon,
         description: 'see all of ziplox extensions. Opens in a new tab',
-        tags: ['othermods', 'library'],
+        tags: ['ziplox', 'library'],
         featured: true
 	},
     {
@@ -11286,7 +11286,7 @@ const hiddenExt = [
         featured: true,
         disabled: false,
         internetConnectionRequired: true,
-        bluetoothRequired: false
+        bluetoothRequired: false,
     },
 	{
         name: 'Line',
