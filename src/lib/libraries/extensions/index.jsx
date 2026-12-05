@@ -11597,10 +11597,9 @@ if (IsLocal || IsLiveTests) {
 			insetIconURL: snailideIcon,
 		    customInsetColor: '#cc00ff',
             iconURL: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-RWnel-yFH8B7obNf21l-F1DpJ7eCVd2oq2SeHm89Xw&s',
-            insetIconURL: turbowarpIcon,
             description: 'THIS EXTENSION IS NOW CLASSIFIED AS LEGACY AND WILL NOT BE UPDATED',
             featured: true,
-            twDeveloper: 'Mr_rudy'
+            extDeveloper: 'Mr_rudy'
 	  },
 	  {      // this extension is April Fools Exclusive and will only come out in the main extension menu and be removed from livetests every April fools day
 		    name: 'April fools',
