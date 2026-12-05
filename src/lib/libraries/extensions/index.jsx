@@ -10896,7 +10896,7 @@ const menuItems = [
         extensionId: 'special_VMExtLibrary',
         iconURL: VMicon,
         description: 'Tons of extensions converted from built-ins.\n\nClick on an extension to add it to your project.',
-        collaborator: 'Listed in the site',
+        collaborator: 'GaiaWindWave90',
         tags: ['gaiamod', 'othermods', 'library', 'potentia'],
         featured: true
 	},
