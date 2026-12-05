@@ -2654,17 +2654,6 @@ const menuItems = [
         credits: 'MikeDev101',
         featured: true
     },
-{
-        name: '3D VR',
-        extensionId: 'jg3dVr',
-        iconURL: jg3dVrExtensionIcon,
-		insetIconURL: jg3dVrInsetExtensionIcon,
-        tags: ['penguinmod'],
-        description: "Unfinished PenguinMod Extension.",
-        extDeveloper: "JeremyGamer13",
-        featured: true,
-		isBuggy: true
-    },
     {
         name: 'PangAI',
         extensionId: 'https://raw.githubusercontent.com/Logise1123/myextensions/refs/heads/main/pangai.js',
@@ -11389,25 +11378,6 @@ if (IsLocal || IsLiveTests) {
             featured: true
         },
         {
-            name: (
-                <FormattedMessage
-                    defaultMessage="TurboWarp Blocks"
-                    description="Name of TW extension"
-                    id="tw.twExtension.name"
-                    values={{
-                        APP_NAME: "TurboWarp"
-                    }}
-                />
-            ),
-            extensionId: 'tw',
-            twDeveloper: 'GarboMuffin',
-            tags: ['turbowarp'],
-            insetIconURL: turbowarpIcon,
-            iconURL: twIcon,
-            description: 'Weird new blocks. Replaced by Sensing Expansion.',
-            featured: true
-        },
-        {
             name: 'the doo doo extension',
             extensionId: 'jgDooDoo',
             iconURL: defaultExtensionIcon,
@@ -11558,14 +11528,17 @@ if (IsLocal || IsLiveTests) {
             featured: true
         },
         {
-            name: '3D Virtual Reality',
+            name: '3D VR',
             extensionId: 'jg3dVr',
             iconURL: jg3dVrExtensionIcon,
+			insetIconURL: jg3dVrInsetExtensionIcon,
             tags: ['penguinmod', 'hardware', '3d'],
             customInsetColor: '#B200FF',
             insetIconURL: jg3dVrInsetExtensionIcon,
             description: 'Do not use for real projects. Not recommended, unstable, and will be rewritten/remade entirely at a later date. In development. May break compatibility. Allow players to really jump into your world!',
+			extDeveloper: "JeremyGamer13",
             featured: true,
+			isBuggy: true,
             extensionWarningOnImport: true
         },
         {
@@ -11613,7 +11586,7 @@ if (IsLocal || IsLiveTests) {
 			disabled: true,
             featured: true,
 	  },
-	  {      // this extension is April Fools Exclusive and will only come out to the main extension menu and be removed from livetests every April fools day
+	  {      // this extension is April Fools Exclusive and will only come out in the main extension menu and be removed from livetests every April fools day
 		    name: 'April fools',
 	        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Aprilfoolsextension/aprilfoolsextension.js',
 	        iconURL: defaultExtensionIcon,
