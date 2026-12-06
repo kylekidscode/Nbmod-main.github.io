@@ -41,6 +41,7 @@ export default [
     { tag: 'divider2', intlLabel: messages.scratch, type: 'divider' },
 	{type: 'subtitle', intlLabel: "Types"},
     { tag: 'graphics', intlLabel: messages.graphics },
+    { tag: 'datamgmt', intlLabel: messages.datamanagement },
     { tag: 'noisemaker', intlLabel: messages.Sound },
     { tag: 'jokes', intlLabel: messages.jokes },
     { tag: 'ai', intlLabel: messages.ai },
