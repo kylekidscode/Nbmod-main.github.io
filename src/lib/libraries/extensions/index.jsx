@@ -9534,7 +9534,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         insetIconURL: unknownsmallicon,
         description: 'Browse, search, and add community costumes, sounds, sprites, and extensions directly into your project.',
-        featured: false,
+        featured: true,
         tags: ['othermods']
     },
     {
@@ -9543,7 +9543,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         insetIconURL: unknownsmallicon,
         description: 'Adds Snap! custom blocks for dictionaries, vectors, set operations, error handling, and advanced list utilities.',
-        featured: false,
+        featured: true,
         tags: ['othermods']
     },
     {
@@ -9552,7 +9552,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         insetIconURL: unknownsmallicon,
         description: 'Take full control of the sequencer so you can fix all of those pesky one-frame-off bugs.',
-        featured: false,
+        featured: true,
         tags: ['othermods']
     },
     {
@@ -9561,7 +9561,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         insetIconURL: unknownsmallicon,
         description: 'Continuously transcribe spoken audio into text using browser speech recognition.',
-        featured: false,
+        featured: true,
         tags: ['othermods']
     },
     {
@@ -9570,7 +9570,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         insetIconURL: unknownsmallicon,
         description: 'Create, edit, blend, and manipulate pixel images, textures, and gradients.',
-        featured: false,
+        featured: true,
         tags: ['othermods']
     },
     {
@@ -9579,7 +9579,7 @@ const menuItems = [
         iconURL: defaultExtensionIcon,
         insetIconURL: unknownsmallicon,
         description: 'Combine all of the benefits of Lists and Arrays, and more! Supports infinite recursion and has cross-compat with Arrays and Iterators.',
-        featured: false,
+        featured: true,
         tags: ['othermods']
 	},
 	{
