@@ -36,7 +36,7 @@ jobs:
       - name: Build with Webpack
         env:
           NODE_ENV: production
-          NODE_OPTIONS: --max-old-space-size=4096
+          NODE_OPTIONS: --max-old-space-size=4096 --openssl-legacy-provider
         run: npx webpack --bail
 
       - name: Upload build artifact
