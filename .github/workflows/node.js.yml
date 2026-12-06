@@ -20,13 +20,24 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 8
+
       - name: Install Node.js 20
         uses: actions/setup-node@v4
         with:
           node-version: '20'
 
-      - name: Install dependencies and build
-        run: npm i -g pnpm@8 && pnpm i --shamefully-hoist --force && NODE_ENV="production" npx webpack --bail
+      - name: Install dependencies
+        run: pnpm i --shamefully-hoist --force --no-frozen-lockfile
+
+      - name: Build with Webpack
+        env:
+          NODE_ENV: production
+          NODE_OPTIONS: --max-old-space-size=4096
+        run: npx webpack --bail
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
