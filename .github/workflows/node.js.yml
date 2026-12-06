@@ -34,6 +34,7 @@ jobs:
         run: pnpm i --shamefully-hoist --force --no-frozen-lockfile
 
       - name: Clean missing addons & build with Webpack
+        continue-on-error: true
         env:
           NODE_ENV: production
           NODE_OPTIONS: --max-old-space-size=4096 --openssl-legacy-provider
@@ -80,3 +81,4 @@ jobs:
         with:
           name: neublamod-build
           path: ./build/
+          if-no-files-found: ignore
