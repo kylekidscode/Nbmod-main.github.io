@@ -33,11 +33,23 @@ jobs:
       - name: Install dependencies
         run: pnpm i --shamefully-hoist --force --no-frozen-lockfile
 
-      - name: Build with Webpack
+      - name: Clean missing addons & build with Webpack
         env:
           NODE_ENV: production
           NODE_OPTIONS: --max-old-space-size=4096 --openssl-legacy-provider
-        run: npx webpack --bail
+        run: |
+          node -e '
+            const fs = require("fs");
+            for (const f of ["src/addons/generated/addon-entries.js", "src/addons/generated/addon-manifests.js"]) {
+              if (!fs.existsSync(f)) continue;
+              const lines = fs.readFileSync(f, "utf8").split("\n").filter(line => {
+                const m = line.match(/\.\.\/addons\/([^/]+)\//);
+                return !m || fs.existsSync("src/addons/addons/" + m[1]);
+              });
+              fs.writeFileSync(f, lines.join("\n"));
+            }
+          '
+          npx webpack --bail
 
       - name: Upload build artifact
         uses: actions/upload-artifact@v4
