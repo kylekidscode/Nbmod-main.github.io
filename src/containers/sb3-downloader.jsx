@@ -17,7 +17,7 @@ const getProjectTitleFromFilename = fileInputFilename => {
     // only parse title with valid scratch project extensions
     // (.sb, .sb2, .sb3, and .pm)
 	////TODO later: 
-    const matches = fileInputFilename.match(/^(.*)(\.sb[23]?|\.sbx|\.pm|\.pmp|\.gaia|\.torch|\.dbp|\.coffee|\.ich|\.zinc|\.falcon|\.banana|\.Ich|\.bm|\.pot|\.neubp|\.tera|\.cw|\.genesis\.arkide|\.dino|\.electra|\.amp|\.dango|\.mist|\.adacraft|\.zip|\.snail)$/);
+    const matches = fileInputFilename.match(/^(.*)(\.sb[123]?|\.sbx|\.sb3x|\.pm|\.pmp|\.neubp|\.nbp|\.nbmod|\.gaia|\.torch|\.dbp|\.coffee|\.arkide|\.dino|\.electra|\.snail|\.ich|\.zinc|\.falcon|\.banana|\.tera|\.cw|\.genesis|\.amp|\.dango|\.mist|\.adacraft|\.tw|\.twp|\.ccw|\.gandi|\.dash|\.mblock|\.mbp|\.picto|\.pbp|\.stretch|\.scratux|\.clipcc|\.clip|\.beetle|\.snap|\.ypr|\.gp|\.gpp|\.byob|\.panther|\.pt|\.insanity|\.whiskers|\.bingo|\.dream|\.enchanting|\.explore|\.ep|\.s4a|\.ardublock|\.abp|\.mind|\.kitten|\.sb4|\.scratch|\.zip)$/i);
     if (!matches) return '';
     return matches[1].substring(0, 100); // truncate project title to max 100 chars
 };
