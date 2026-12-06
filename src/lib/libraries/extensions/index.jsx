@@ -794,7 +794,7 @@ const menuItems = [
 	    customInsetColor: '#330044',
         insetIconURL: neublamodicon,
 	    featured: true,
-	    tags: ['neublamod', 'joke'],
+	    tags: ['neublamod', 'jokes'],
         extDeveloper: 'Kyle'
 	},  
     {
@@ -8766,7 +8766,124 @@ const menuItems = [
         featured: true,
         tags: ['allay']
 	},
-	{    // gvdvdxxmod
+{     // ruby
+    name: 'Poop Extension',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/poop.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/poop.png',
+    insetIconURL: unknownsmallicon,
+    description: 'The most useful, amazing, and well done extension, made by the most cool person ever! (ddededodediamante)',
+    featured: true,
+    tags: ['ruby', 'jokes']
+},
+{
+    name: 'Mewing Utils',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/mewingUtils.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/mewingUtils.png',
+    insetIconURL: unknownsmallicon,
+    description: 'Wanted to mew easily? Mewing Utils is here!',
+    featured: true,
+    tags: ['ruby', 'jokes']
+},
+{
+    name: 'Joe',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/Joe.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/Joe.png',
+    insetIconURL: unknownsmallicon,
+    description: 'Joe',
+    featured: true,
+    tags: ['ruby', 'jokes']
+},
+{
+    name: 'PenguinPedia',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/penguinpedia.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/penguinpedia.webp',
+    insetIconURL: unknownsmallicon,
+    description: 'Get a lot of data from Wikipedia, like definitions and images!',
+    featured: true,
+    tags: ['ruby']
+},
+{
+    name: 'Speech2Text',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/speechtotext.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/speechtotext.png',
+    insetIconURL: unknownsmallicon,
+    description: 'Recognizes words or sentences said into the microphone. Experimental, can be innacurate sometimes.',
+    featured: true,
+    tags: ['ruby', 'noisemaker']
+},
+{
+    name: 'ToastNotifs',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/toastnotifs.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/toastnotifs.png',
+    insetIconURL: unknownsmallicon,
+    description: 'Wanted to make an notification system in your project but you couldn\'t make it work? Toast Notifs is here! (add unsandboxed)',
+    featured: true,
+    tags: ['ruby']
+},
+{
+    name: '1mbShortener',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/1mb.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/1mb.svg',
+    insetIconURL: unknownsmallicon,
+    description: 'Using 1mb Api you can now share links without it being long!',
+    featured: true,
+    tags: ['ruby', 'datamgmt']
+},
+{
+    name: 'GoFile',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/gofile.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/gofile.png',
+    insetIconURL: unknownsmallicon,
+    description: 'Upload any files with no limits using the gofile.io service. Updates may come with better features.',
+    featured: true,
+    tags: ['ruby', 'noisemaker']
+},
+{
+    name: 'TurboGemini',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/geminiai.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/turbogemini.webp',
+    insetIconURL: unknownsmallicon,
+    description: 'Use Google\'s brand-new Gemini AI technology (similar to ChatGPT) inside your projects.',
+    featured: true,
+    tags: ['ruby', 'ai']
+},
+{
+    name: 'PenguinHook',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/penguinhook.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/penguinhook.png',
+    insetIconURL: unknownsmallicon,
+    description: 'Send Webhook requests, that can be Discord or any type of webhook.',
+    featured: true,
+    tags: ['ruby']
+},
+{
+    name: 'Ruby Maps',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/rubymaps.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/rubymaps.svg',
+    insetIconURL: unknownsmallicon,
+    description: 'An extension that lets you integrate the power of maps into your projects!',
+    featured: true,
+    tags: ['ruby']
+},
+{
+    name: 'Analytics',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/analytics.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/analytics.webp',
+    insetIconURL: unknownsmallicon,
+    description: 'See Analytics about your project, using our sophisticated web tools.',
+    featured: true,
+    tags: ['ruby']
+},
+{
+    name: 'TurboWeather',
+    extensionId: 'https://ruby-devs.vercel.app/cdn/extensions/turboweather.js',
+    iconURL: 'https://ruby-devs.vercel.app/cdn/thumbnails/turboweather.webp',
+    insetIconURL: unknownsmallicon,
+    description: 'Show weather and location data for any place in our world. Data that could be used for doxxing is deleted from results.',
+    featured: true,
+    tags: ['ruby']
+   },
+   {    // gvdvdxxmod
 		name: 'HTML5 Elements',
         extensionId: 'html5',
 		insetIconURL: gm2HTML5Small,
