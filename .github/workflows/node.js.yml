@@ -33,23 +33,44 @@ jobs:
       - name: Install dependencies
         run: pnpm i --shamefully-hoist --force --no-frozen-lockfile
 
-      - name: build with Webpack
+      - name: Clean missing addons & build with Webpack
         env:
           NODE_ENV: production
           NODE_OPTIONS: --max-old-space-size=4096 --openssl-legacy-provider
         run: |
           node -e '
             const fs = require("fs");
-            for (const f of ["src/addons/generated/addon-entries.js", "src/addons/generated/addon-manifests.js"]) {
-              if (!fs.existsSync(f)) continue;
-              let txt = fs.readFileSync(f, "utf8");
-              txt = txt.replace(/^[^\n]*\.\.\/addons\/([^/]+)\/[^\n]*\n?/gm, (match, id) =>
-                fs.existsSync("src/addons/addons/" + id) ? match : ""
-              );
-              txt = txt.replace(/^\s*["\x27]([a-z0-9-]+)["\x27]\s*:\s*\{[\s\S]*?\n\s*\},?\n?/gm, (match, id) =>
-                fs.existsSync("src/addons/addons/" + id) ? match : ""
-              );
-              fs.writeFileSync(f, txt);
+            const path = require("path");
+            const dir = "src/addons/generated";
+            if (fs.existsSync(dir)) {
+              for (const file of fs.readdirSync(dir)) {
+                if (!file.endsWith(".js")) continue;
+                const full = path.join(dir, file);
+                const lines = fs.readFileSync(full, "utf8").split("\n");
+                const missing = new Set();
+                for (const l of lines) {
+                  const m = l.match(/\.\.\/addons\/([^/"\x27]+)\//);
+                  if (m && !fs.existsSync("src/addons/addons/" + m[1])) missing.add(m[1]);
+                }
+                if (missing.size) {
+                  console.log("Removing missing addons from", file, [...missing]);
+                  let out = [], skipDepth = 0;
+                  for (const l of lines) {
+                    const hit = [...missing].some(id => l.includes(`"${id}"`) || l.includes(`\x27${id}\x27`) || l.includes(`/${id}/`));
+                    if (skipDepth > 0) {
+                      skipDepth += (l.match(/\{/g) || []).length - (l.match(/\}/g) || []).length;
+                      continue;
+                    }
+                    if (hit) {
+                      const open = (l.match(/\{/g) || []).length - (l.match(/\}/g) || []).length;
+                      if (open > 0) skipDepth = open;
+                      continue;
+                    }
+                    out.push(l);
+                  }
+                  fs.writeFileSync(full, out.join("\n"));
+                }
+              }
             }
           '
           npx webpack --bail
