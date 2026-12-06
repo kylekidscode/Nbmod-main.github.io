@@ -31,6 +31,7 @@ export default [
     { tag: 'applele', intlLabel: messages.AppleleMod },
     { tag: 'capivara', intlLabel: messages.CapivaraMod },
 	{ tag: 'dash', intlLabel: messages.dash },
+    { tag: 'ruby', intlLabel: messages.ruby },
     { tag: 'rw', intlLabel: messages.RemixWarp },
     { tag: 'ow', intlLabel: messages.OpenWarp },
     { tag: 'ac', intlLabel: messages.aftercode },
