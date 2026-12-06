@@ -1,5 +1,8 @@
 name: NeublaMod
 
+env:
+  FORCE_JAVASCRIPT_ACTIONS_TO_NODE20: true
+
 on:
   workflow_dispatch:
   repository_dispatch:
