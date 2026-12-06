@@ -4533,17 +4533,6 @@ const menuItems = [
         description: "get and post stuff, i guess.",
         featured: true,
 	},
-    {
-        name: 'Fleef',
-        extensionId: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/legacy-extensions/fleef.js',
-		tags: ['uncategorized', 'dinosaurmod'],
-        iconURL: defaultExtensionIcon,
-		insetIconURL: dinosaurmodIcon,
-		customInsetColor: '#80f41a',
-        description: 'this extension refuses to be committed.',
-        extDeveloper: 'MrIncredibleMaker',
-        featured: true
-	},
 	{    // snail ide
 		name: 'Rounding+',
         description: 'Expansion to the rounding blocks',
@@ -11233,6 +11222,15 @@ const hiddenExt = [
             description: 'Play and customize TTS audio',
 			tags: ['special', 'othermods', 'noisemaker'],
             credits: 'ddededodediamante',
+            featured: true
+		 },
+		 {
+            name: 'UliBlock Community Gallery',
+            extensionId: 'uliblock_community_gallery',
+	        href: 'https://123asxcqasdc.github.io/turbowarp-extensions/',
+            iconURL: require('../extensions/other/uliblock-logo.svg'),
+            description: '480+ extensions from 12 community galleries, including author and source information, filters, search, and offline disk caching.',
+            tags: ['othermods'],
             featured: true
         },
         {
