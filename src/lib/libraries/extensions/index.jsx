@@ -11094,6 +11094,24 @@ const menuItems = [
         credits: 'Started by JeremyGamer13, continued by jwklong, modified by Aness6040',
         tags: ['electramod', 'builders', 'extcreate'],
         featured: true
+	},
+	{
+        name: 'PotentiaBuilder',
+        href: 'https://potentiamod.github.io/PotentiaBuilder/',
+        extensionId: 'special_PotentiaBuilder',
+        iconURL: require('../extensions/potentiamod/PotentiaBuilder.svg'),
+        description: 'Make your own extensions with a block-based UI.',
+        tags: ['potentia', 'builders'],
+        featured: true
+	},
+	{
+        name: 'GaiaBuilder',
+        href: 'https://gaiawindwave90.github.io/GaiaBuilder/',
+        extensionId: 'special_GaiaBuilder',
+        iconURL: require('../extensions/gaiamod/GaiaBuilder.png'),
+        description: 'Make your own extensions with ease! Based on CapivaraMod Builder.',
+        tags: ['gaiamod', 'builders'],
+        featured: true
     },
     {
         name: 'GaiaMod Extension Editor',
