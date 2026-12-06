@@ -33,7 +33,7 @@ jobs:
       - name: Install dependencies
         run: pnpm i --shamefully-hoist --force --no-frozen-lockfile
 
-      - name: Clean missing addons & build with Webpack
+      - name: build with Webpack
         env:
           NODE_ENV: production
           NODE_OPTIONS: --max-old-space-size=4096 --openssl-legacy-provider
@@ -42,11 +42,14 @@ jobs:
             const fs = require("fs");
             for (const f of ["src/addons/generated/addon-entries.js", "src/addons/generated/addon-manifests.js"]) {
               if (!fs.existsSync(f)) continue;
-              const lines = fs.readFileSync(f, "utf8").split("\n").filter(line => {
-                const m = line.match(/\.\.\/addons\/([^/]+)\//);
-                return !m || fs.existsSync("src/addons/addons/" + m[1]);
-              });
-              fs.writeFileSync(f, lines.join("\n"));
+              let txt = fs.readFileSync(f, "utf8");
+              txt = txt.replace(/^[^\n]*\.\.\/addons\/([^/]+)\/[^\n]*\n?/gm, (match, id) =>
+                fs.existsSync("src/addons/addons/" + id) ? match : ""
+              );
+              txt = txt.replace(/^\s*["\x27]([a-z0-9-]+)["\x27]\s*:\s*\{[\s\S]*?\n\s*\},?\n?/gm, (match, id) =>
+                fs.existsSync("src/addons/addons/" + id) ? match : ""
+              );
+              fs.writeFileSync(f, txt);
             }
           '
           npx webpack --bail
