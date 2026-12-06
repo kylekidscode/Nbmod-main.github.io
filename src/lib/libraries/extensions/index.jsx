@@ -11119,7 +11119,7 @@ const menuItems = [
         iconURL: 'https://github.com/Snail-IDE/snail-ide.github.io/blob/develop/src/lib/libraries/extensions/snail-ide/ruby.png?raw=true',
         description: 'View the Useful Ruby Team Extensions!',
         credits: 'Ruby Team',
-        tags: ['library'],
+        tags: ['library', 'ruby'],
         featured: true
 	},
     {
