@@ -109,7 +109,7 @@ const SBFileUploaderHOC = function (WrappedComponent) {
                 
                 // pm: Some bad browsers block any file type (Safari) so we need to only add .accept for those which can handle it properly
                 if (isTypeFilterAvailable()) {
-                    this.inputElement.accept = '.sb,.sb2,.sb3,.sbx,.pm,.pmp,.gaia,.torch,.dbp,.coffee,.arkide,.snail,.dino,.electra';
+                    this.inputElement.accept = '.sb,.sb1,.sb2,.sb3,.sbx,.sb3x,.pm,.pmp,.neubp,.nbp,.nbmod,.gaia,.torch,.dbp,.coffee,.arkide,.dino,.electra,.snail,.ich,.zinc,.falcon,.banana,.tera,.cw,.genesis,.amp,.dango,.mist,.adacraft,.tw,.twp,.ccw,.gandi,.dash,.ruby,.emerald,.sapphire,.amethyst,.opal,.topaz,.quartz,.jade,.cobalt,.onyx,.obsidian,.prism,.nova,.nebula,.astro,.cosmos,.stellar,.star,.moon,.sun,.solar,.lunar,.eclipse,.orbit,.void,.abyss,.chaos,.nexus,.core,.pulse,.spark,.volt,.flux,.wave,.echo,.aero,.hydro,.pyro,.cryo,.geo,.bio,.tech,.cyber,.pixel,.bit,.byte,.code,.dev,.mod,.proj,.project,.zip';
                 }
 
                 this.inputElement.style = 'display: none;';
@@ -186,8 +186,8 @@ const SBFileUploaderHOC = function (WrappedComponent) {
             if (!fileInputFilename) return '';
             // only parse title with valid scratch project extensions
             // (.sb, .sb2, and .sb3)
-			////TODO later: .ich, .zinc, .falcon, .banana, .tera, .cw, .genesis
-            const matches = fileInputFilename.match(/^(.*)(\.sb[23]?|\.sbx|\.pm|\.pmp|\.gaia|\.torch|\.dbp|\.coffee|\.arkide|\.snail|\.dino|\.electra)$/);
+			////TODO later:
+            const matches = fileInputFilename.match(/^(.*)(\.sb[123]?|\.sbx|\.sb3x|\.pm|\.pmp|\.neubp|\.nbp|\.nbmod|\.gaia|\.torch|\.dbp|\.coffee|\.arkide|\.dino|\.electra|\.snail|\.ich|\.zinc|\.falcon|\.banana|\.tera|\.cw|\.genesis|\.amp|\.dango|\.mist|\.adacraft|\.tw|\.twp|\.ccw|\.gandi|\.dash|\.mblock|\.mbp|\.picto|\.pbp|\.stretch|\.scratux|\.clipcc|\.clip|\.beetle|\.snap|\.ypr|\.gp|\.gpp|\.byob|\.panther|\.pt|\.insanity|\.whiskers|\.bingo|\.dream|\.enchanting|\.explore|\.ep|\.s4a|\.ardublock|\.abp|\.mind|\.kitten|\.sb4|\.scratch|\.zip)$/i);
             if (!matches) return '';
             return matches[1].substring(0, 100); // truncate project title to max 100 chars
         }
