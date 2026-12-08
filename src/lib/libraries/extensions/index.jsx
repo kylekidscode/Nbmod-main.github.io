@@ -829,8 +829,20 @@ const menuItems = [
 	    featured: true,
 	    tags: ['neublamod'],
         extDeveloper: 'Kyle'
+	},
+	{     //potentiamod
+        name: 'PotentiaMod Extra Blocks',
+        extensionId: 'potentia',
+        iconURL: require('../extensions/potentiamod/pot.svg'),
+		insetIconURL: require('../extensions/icons/potentiamod.svg'),
+		customInsetColor: '#4800CC',
+		isNew: false,
+        description: 'A collection of useful, PotentiaMod-exclusive blocks.',
+        tags: ['potentia'],
+        featured: true,
+        incompatibleWithScratch: true
     },
-    {    //potentiamod 
+    {
         name: 'PotentiaMod Stuff',
         extensionId: 'https://potentiamod.github.io/pot-extensions/GaiaWindWave90/POTStuff.js',
         iconURL: 'https://potentiamod.github.io/pot-extensions/images/GaiaWindWave90/POTStuff.svg',
