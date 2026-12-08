@@ -832,11 +832,11 @@ const menuItems = [
 	},
 	{     //potentiamod
         name: 'PotentiaMod Extra Blocks',
-        extensionId: 'potentia',
+        extensionId: 'pot',
         iconURL: require('../extensions/potentiamod/pot.svg'),
 		insetIconURL: require('../extensions/icons/potentiamod.svg'),
 		customInsetColor: '#4800CC',
-		isNew: false,
+		isNew: true,
         description: 'A collection of useful, PotentiaMod-exclusive blocks.',
         tags: ['potentia'],
         featured: true,
