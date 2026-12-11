@@ -10870,6 +10870,19 @@ const menuItems = [
 		isNew: false,
         featured: true
 	},
+	{
+        name: 'Pen Group Extension Gallery',
+        href: 'https://pen-group.github.io/extensions/',
+        extensionId: 'PengExtensionLibrary',
+        iconURL: require('../Pengroup/Pengroupext.svg'),
+		insetIconURL: require('../Pengroup/Insetpengroup.svg'),
+        customInsetColor: '#15B07F',
+        description: 'Find various pen-related extensions and addons to Pen Plus.',
+		collaborator: 'Pen Group',
+        tags: ['othermods', 'library'],
+		isNew: true,
+        featured: true
+	},
     {
 		name: 'Cocrea World Extension Marketplace',
         href: 'https://assets.ccw.site/extensions/',
