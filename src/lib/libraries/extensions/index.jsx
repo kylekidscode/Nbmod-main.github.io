@@ -10512,6 +10512,15 @@ const menuItems = [
         description: 'Encode Text Into Numbers',
         tags: ['othermods'],
         featured: true,
+	},
+	{
+        name: 'Browser Utilitys',
+        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/BrowserUtilitys.js',
+        collaborator: 'Minecraftcoast',
+        iconURL: 'https://cdn.phototourl.com/anon/2026-12-12-55750a4e-304e-4625-a846-1833bef6a6ff.png',
+        description: 'Open Tabs, Send Notifications And More',
+        tags: ['othermods'],
+        featured: true,
      },
 	 {
         name: 'OneGpio Arduino',
