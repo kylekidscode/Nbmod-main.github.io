@@ -10521,6 +10521,15 @@ const menuItems = [
         description: 'Open Tabs, Send Notifications And More',
         tags: ['othermods'],
         featured: true,
+	},
+	{
+        name: 'THE vedal extension',
+        extensionId: 'https://extensions.tutelmod.com/extensions/vedal789/vedal.js',
+        collaborator: 'vedal',
+        iconURL: 'https://extensions.tutelmod.com/images/vedal789/vedal.avif',
+        description: 'An extension that adds a single block that does the vedal, whatever that is. (Original code by JeremyGamer13)',
+        tags: ['othermods', 'joke'],
+        featured: true,
      },
 	 {
         name: 'OneGpio Arduino',
