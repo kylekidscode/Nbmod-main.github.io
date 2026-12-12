@@ -10528,7 +10528,7 @@ const menuItems = [
         collaborator: 'vedal',
         iconURL: 'https://extensions.tutelmod.com/images/vedal789/vedal.avif',
         description: 'An extension that adds a single block that does the vedal, whatever that is. (Original code by JeremyGamer13)',
-        tags: ['othermods', 'joke'],
+        tags: ['othermods', 'jokes'],
         featured: true,
      },
 	 {
