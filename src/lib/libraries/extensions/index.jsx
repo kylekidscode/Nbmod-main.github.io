@@ -10503,6 +10503,15 @@ const menuItems = [
     ),
     featured: true,
     internetConnectionRequired: true
+	},
+	{     // preloads & more
+        name: 'Text To Numbers',
+        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/TextToNumbers.js',
+        collaborator: 'Minecraftcoast',
+        iconURL: 'https://cdn.phototourl.com/anon/2026-12-12-5e8c2cdc-71b5-4bdf-bb52-eca07ad7979f.png',
+        description: 'Encode Text Into Numbers',
+        tags: ['othermods'],
+        featured: true,
      },
 	 {
         name: 'OneGpio Arduino',
