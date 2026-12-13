@@ -11317,7 +11317,7 @@ const menuItems = [
         href: 'https://capivaramod.github.io/capivaramodbuilder/',
         extensionId: 'special_capivaraBuilder',
         description: 'CapivaraMod version of TurboBuilder',
-		iconURL: require('../extensions/potentiamod/placeholder.png'),
+		iconURL: defaultExtensionIcon,
         collaborator: 'Started by JeremyGamer13, continued by jwklong, modified by Ovelhart',
         tags: ['capivaramod', 'builders'],
         featured: true
