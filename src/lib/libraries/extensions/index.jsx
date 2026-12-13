@@ -11349,7 +11349,7 @@ const hiddenExt = [
             extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/spriteController.js',
             iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/spriteController.svg',
             description: 'Control or send events to sprites',
-			tags: ['special', 'othermods'],
+			tags: ['special', 'othermods', 'dde'],
             credits: 'ddededodediamante',
             featured: true
         },
@@ -11369,7 +11369,7 @@ const hiddenExt = [
             extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/potatoExtension.js',
             iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/potatoExtension.svg',
             description: 'yummy potatoes 🥔',
-			tags: ['special', 'othermods', 'joke'],
+			tags: ['special', 'othermods', 'joke', 'dde'],
             credits: 'ddededodediamante',
             featured: true
         },
