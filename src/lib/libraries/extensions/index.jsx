@@ -10523,6 +10523,15 @@ const menuItems = [
         featured: true,
 	},
 	{
+        name: 'Random Utils (Minecraftcoast)',
+        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/RandomUtils.js',
+        collaborator: 'Minecraftcoast',
+        iconURL: 'https://cdn.phototourl.com/anon/2026-12-13-184f4bf8-e793-444e-9429-93e4506471c9.png',
+        description: 'Anything And Everything',
+        tags: ['othermods'],
+        featured: true,
+	},
+	{
         name: 'THE vedal extension',
         extensionId: 'https://extensions.tutelmod.com/extensions/vedal789/vedal.js',
         collaborator: 'vedal',
