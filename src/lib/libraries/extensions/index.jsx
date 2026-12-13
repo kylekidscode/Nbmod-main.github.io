@@ -11372,6 +11372,78 @@ const hiddenExt = [
 			tags: ['special', 'othermods', 'joke', 'dde'],
             credits: 'ddededodediamante',
             featured: true
+		},
+{
+    name: 'Sweet Alerts',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/sweetAlert2',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/sweetAlert2.svg',
+    description: 'Display customizable alerts and popups.',
+    featured: true,
+    tags: ['dde'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'String Mutilation',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/stringMutilation',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/stringMutilation.png',
+    description: 'Modify a string in various ways.',
+    featured: true,
+    tags: ['dde'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'Measurement Format',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/measurementFormat',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/measurementFormat.svg',
+    description: 'Convert and format units.',
+    featured: true,
+    tags: ['dde'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'Speech Synthesis',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/speechSynthesis',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/speechSynthesis.svg',
+    description: 'Play and customize TTS audio.',
+    featured: true,
+    tags: ['dde'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'Nasa Media Search',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/nasaMediaSearch',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/nasaMediaSearch.svg',
+    description: "Search for images on Nasa's public database.",
+    featured: true,
+    tags: ['dde'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'Poop Extension',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/poopExtension',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/poopExtension.svg',
+    description: 'The best poop ever!',
+    featured: true,
+    tags: ['dde', 'jokes'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'Subway Surfers',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/subwaySurfers',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/subwaySurfers.png',
+    description: "Watch Subway Surfers while you're coding. Multitask!",
+    featured: true,
+    tags: ['dde', 'jokes'],
+    credits: 'ddededodediamante'
+},
+{
+    name: 'Super Booleans',
+    extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/superBooleans.js',
+    iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/superBooleans.svg',
+    description: 'Overly complex booleans.',
+    featured: true,
+    tags: ['dde'],
+    credits: 'ddededodediamante'
         },
         {
             name: 'Jungle Inferno',
