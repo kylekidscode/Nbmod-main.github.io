@@ -4302,7 +4302,7 @@ const menuItems = [
 	{    // electramod
 		name: 'Debugger Console',
         description: 'Based on Turbowarp CN\'s Debugger by NOname',
-        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/debuggerconsole.js',
+        extensionId: 'https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/extensions/Aness6040/debuggerconsole.js',
         iconURL: 'https://electramod-extensions-gallery.vercel.app/images/Aness6040/debuggerconsole.svg',
         credits: 'Aness6040',
 		insetIconURL: electramodIcon,
@@ -4312,7 +4312,7 @@ const menuItems = [
     },
     {
         name: 'Lazy Multi-lines',
-        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/lazymultilines.js',
+        extensionId: 'https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/extensions/Aness6040/lazymultilines.js',
         extDeveloper: 'Aness6040',
         description: 'A handy extension for JavaScript Extension or to create your own text file!',
         iconURL: 'https://electramod-extensions-gallery.vercel.app/images/Aness6040/lazymultilines.svg',
@@ -4323,7 +4323,7 @@ const menuItems = [
     },
     {
         name: 'Jul Mik Utilities',
-        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/julmik6478/julmik_utilities.js',
+        extensionId: 'https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/extensions/julmik6478/julmik_utilities.js',
         credits: 'V1 & V2 by julmik6478, V3 by Aness6040',
         description: 'An Extension of Blocks Utilities by Jul Mik (V1 and V2 when named Jul Mik Blocks with Turbobuilder) and helped by Aness6040 (Actual v3)',
         iconURL: 'https://electramod-extensions-gallery.vercel.app/images/julmik6478/julmik_utilities.svg',
@@ -4334,7 +4334,7 @@ const menuItems = [
     },
      {
         name: 'ElectraAPI',
-        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/electraapi.js',
+        extensionId: 'https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/extensions/Aness6040/electraapi.js',
         extDeveloper: 'Aness6040',
         description: 'Based on Pang API for ElectraMod.',
         iconURL: 'https://electramod-extensions-gallery.vercel.app/images/Aness6040/electraapi.svg',
@@ -4346,7 +4346,7 @@ const menuItems = [
     {
         name: 'ElectraGPT',
         description: 'ElectraMod modification of PenguinGPT! Adds more prompts like Mishael or Slixbot!\nElectraGPT banner by Aness6040',
-        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/MubiLop/electragpt.js',
+        extensionId: 'https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/extensions/MubiLop/electragpt.js',
         iconURL: 'https://electramod-extensions-gallery.vercel.app/images/MubiLop/electragpt.png',
         credits: 'MubiLop',
 		insetIconURL: electramodIcon,
@@ -4357,7 +4357,7 @@ const menuItems = [
     {
         name: 'Markdown to HTML',
         description: 'Converts Markdown to HTML code.',
-        extensionId: 'https://electramod-extensions-gallery.vercel.app/extensions/Aness6040/md2html.js',
+        extensionId: 'https://raw.githubusercontent.com/ElectraMod/ElectraMod-ExtensionsGallery/refs/heads/main/static/extensions/Aness6040/md2html.js',
         iconURL: 'https://electramod-extensions-gallery.vercel.app/images/Aness6040/md2html.png',
         credits: 'Aness6040',
 		insetIconURL: electramodIcon,
