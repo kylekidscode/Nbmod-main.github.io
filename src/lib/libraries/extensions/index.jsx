@@ -11897,14 +11897,14 @@ if (IsLocal || IsLiveTests) {
 	        customInsetColor: '#330044',
             insetIconURL: neublamodicon,
 	        featured: true,
-	        tags: ['neublamod'],
+	        tags: ['neublamod', 'jokes'],
             extDeveloper: 'Kyle'
 	    },
 		{
             name: 'Kylomask',
             extensionId: 'jwKylomask',
             iconURL: jwKylomaskExtensionThumb,
-            tags: ['penguinmod'],
+            tags: ['penguinmod', 'jokes'],
             description: 'Cool blocks that should be used in every project!',
             extDeveloper: 'KylomaskGamer',
             featured: true
