@@ -10464,7 +10464,18 @@ const menuItems = [
         connectionIconURL: jikkoConnectionIconURL,
         connectionSmallIconURL: jikkoConnectionSmallIconURL,
         connectingMessage: 'Connecting'
-    },
+	 },
+	 {
+        name: 'iTunes Music',
+        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/More/itunes.js',
+        collaborator: 'ML for Kids & Apple',
+        iconURL: require('/iTunes3scratch/ITunesthumbnail.png'),
+        insetIconURL: require('/iTunes3scratch/Itunes.png'),
+        description: 'Get song data from iTunes Music.',
+        tags: ['othermods'],
+        featured: true,
+        internetConnectionRequired: true,
+	},
 	{
         name: 'Lpp',
         extensionId: 'https://electramod-extensions-gallery.vercel.app/internal_extensions/lpp/index.global.js',
