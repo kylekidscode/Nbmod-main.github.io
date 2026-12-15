@@ -145,6 +145,7 @@ import pmInlineBlocksExtensionIcon from './penguinmod/extensions/inlineblocks.pn
 import jgPackagerApplicationsExtensionIcon from './penguinmod/extensions/packagedApplications.png';
 import jgPackagerApplicationsInsetExtensionIcon from './penguinmod/extensions/packagedApplications_inset.png';
 import spJSONExtensionIcon from './penguinmod/extensions/sp_json.svg';
+import jwKylomaskExtensionThumb from './penguinmod/extensions/jwKylomask.svg';
 
 // import jgTweeningExtensionIcon from './penguinmod/extensions/tween.png';
 import jgsilvxrcatInterfacesExtensionIcon from './penguinmod/extensions/interfaces2.png';
@@ -11898,6 +11899,15 @@ if (IsLocal || IsLiveTests) {
 	        featured: true,
 	        tags: ['neublamod'],
             extDeveloper: 'Kyle'
+	    },
+		{
+            name: 'Kylomask',
+            extensionId: 'jwKylomask',
+            iconURL: jwKylomaskExtensionThumb,
+            tags: ['penguinmod'],
+            description: 'Cool blocks that should be used in every project!',
+            extDeveloper: 'KylomaskGamer',
+            featured: true
         },
         {
             name: 'p5.js',
