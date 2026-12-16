@@ -2920,7 +2920,7 @@ const menuItems = [
         credits: 'ddededodediamante',
         insetIconURL: penguinmodIcon,
 		customInsetColor: '#00c3ff',
-        tags: ['penguinmod'],
+        tags: ['penguinmod', 'time'],
         featured: true
     },
     {
@@ -3464,7 +3464,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Sharktilities.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Sharktilities.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'utility'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -3484,7 +3484,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Scratch-Utilities.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Scratch-Utilities.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'utility', 'deprecated'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -3504,7 +3504,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Tune-Shark.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Tune-Shark.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'deprecated'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -3583,7 +3583,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Camera-Sensing-Plus.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Better-Input.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'deprecated'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -3923,7 +3923,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Money-Utilities.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Money-Utilities.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'deprecated'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -4064,7 +4064,7 @@ const menuItems = [
       credits: 'SharkPool',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/Captchas.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/Captchas.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'deprecated'],
 	  featured: true,
 	  credits: 'SharkPool'
     },
@@ -4200,7 +4200,7 @@ const menuItems = [
       credits: 'ObscuraPH',
       extensionId: 'https://sharkpools-extensions.vercel.app/extension-code/MIDI-Tools.js',
       iconURL: 'https://sharkpools-extensions.vercel.app/extension-thumbs/MIDI-Tools.svg',
-      tags: ['sharkpool'],
+      tags: ['sharkpool', 'noisemaker'],
 	  featured: true
 	},
 	{    // arkide
@@ -4210,7 +4210,7 @@ const menuItems = [
         iconURL: 'https://extensions.arkide.site/images/Ark/banner.png',
 		insetIconURL: arkideIcon,
 		customInsetColor: '#5900FF',
-        tags: ['arkide', 'ai'],
+        tags: ['arkide', 'ai', 'utility'],
         description: 'A simple extension that adds some cool new blocks from ArkIDE. Google Gemini included.',
         featured: true
     },
@@ -4243,7 +4243,7 @@ const menuItems = [
         iconURL: 'https://extensions.arkide.site/images/Ark/timerutils.svg',
 		insetIconURL: arkideIcon,
 		customInsetColor: '#5900FF',
-        tags: ['arkide'],
+        tags: ['arkide', 'time'],
         description: 'An extension that helps you count down to certain dates without having to do a bunch of math and coding.',
         featured: true
     },
@@ -4555,7 +4555,7 @@ const menuItems = [
         iconURL: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/numberblocks.png',
 		insetIconURL: dinosaurmodIcon,
 		customInsetColor: '#80f41a',
-        tags: ['dinosaurmod', 'joke'],
+        tags: ['dinosaurmod', 'jokes'],
         description: 'a numberblocks extension.',
         credits: 'Numberblocks',
         featured: true
@@ -4945,7 +4945,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: 'unknownsmallicon',
         featured: true,
-        tags: ['applele', 'economy'],
+        tags: ['applele'],
         extDeveloper: 'Dimix'
     },
     {
@@ -4956,7 +4956,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: 'unknownsmallicon',
         featured: true,
-        tags: ['applele', 'shops'],
+        tags: ['applele'],
         extDeveloper: 'Dimix'
     },
     {
@@ -4967,7 +4967,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: 'unknownsmallicon',
         featured: true,
-        tags: ['applele', 'soccer', 'predictions'],
+        tags: ['applele'],
         extDeveloper: 'Dimix'
     },
     {
@@ -4978,7 +4978,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: 'unknownsmallicon',
         featured: true,
-        tags: ['applele', 'ai', 'gemini'],
+        tags: ['applele', 'ai'],
         extDeveloper: 'Dimix'
     },
     {
@@ -4989,7 +4989,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: 'unknownsmallicon',
         featured: true,
-        tags: ['applele', 'translations', 'language'],
+        tags: ['applele'],
         extDeveloper: 'Dimix'
     },
     {
@@ -5000,7 +5000,7 @@ const menuItems = [
         customInsetColor: '#000000',
         insetIconURL: 'unknownsmallicon',
         featured: true,
-        tags: ['applele', 'operators', 'math', 'strings'],
+        tags: ['applele', 'math'],
         extDeveloper: 'Dimix'
     },
 	{    // nitro bolt
@@ -7036,7 +7036,7 @@ const menuItems = [
         insetIconURL: unknownsmallicon,
         featured: true,
         tags: ['cyscrexthub'],
-        extDeveloper: 'Maxkore'
+        extDeveloper: 'Maxkore',
     },
     {
         name: '毛玻璃Mac风窗口',
@@ -11054,7 +11054,7 @@ const menuItems = [
         tags: ['othermods', 'library', 'disabled'],
 		disabled: true,
         featured: true
-	},
+  /*},
     {
         name: "Espresso Extension Hub",
         iconURL: defaultExtensionIcon,
@@ -11062,7 +11062,7 @@ const menuItems = [
         extensionId: 'special_espressoExtensionHub',
         description: 'Manage your extensions.',
         tags: ['othermods', 'library'],
-        featured: true
+        featured: false */
 	},
     {
         name: 'Survs Gallery',
@@ -11913,7 +11913,7 @@ if (IsLocal || IsLiveTests) {
             featured: true,
             extDeveloper: 'Mr_rudy'
 	  },
-	  {      // this extension is April Fools Exclusive and will only come out in the main extension menu and be removed from livetests every April fools day
+	  {      // this extension is April Fools Exclusive and will only come out in the main extension menu and be removed from livetests every April fools
 		    name: 'April fools',
 	        extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Aprilfoolsextension/aprilfoolsextension.js',
 	        iconURL: defaultExtensionIcon,
@@ -11929,6 +11929,8 @@ if (IsLocal || IsLiveTests) {
             extensionId: 'jwKylomask',
             iconURL: jwKylomaskExtensionThumb,
             tags: ['penguinmod', 'jokes'],
+			insetIconURL: penguinmodIcon,
+		    customInsetColor: '#00c3ff',
             description: 'Cool blocks that should be used in every project!',
             extDeveloper: 'KylomaskGamer',
             featured: true
