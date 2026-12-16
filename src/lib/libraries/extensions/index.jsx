@@ -11934,6 +11934,14 @@ if (IsLocal || IsLiveTests) {
             description: 'Cool blocks that should be used in every project!',
             extDeveloper: 'KylomaskGamer',
             featured: true
+	  /*},
+		{
+            name: 'CoreEx',
+            extensionId: 'coreExample',
+            iconURL: defaultExtensionIcon,
+            tags: ['scratch', 'dev'],
+            description: 'no description provided :(',
+            featured: false */
         },
         {
             name: 'p5.js',
