@@ -844,6 +844,17 @@ const menuItems = [
 		extDeveloper: 'Kyle',
         collaborator: 'YouTube'
 	},
+	{   
+		name: 'Scratch Operations',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/More/Scratchoperations.js',
+	    iconURL: require('../Extension images/Scratchoperations.png'),
+		description: 'no description provided :(',
+	    customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+	    featured: true,
+	    tags: ['neublamod'],
+        extDeveloper: 'Kyle'
+	},
 	{     //potentiamod
         name: 'PotentiaMod Extra Blocks',
         extensionId: 'pot',
