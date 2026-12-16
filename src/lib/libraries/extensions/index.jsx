@@ -445,6 +445,7 @@ import Pooiod7extgalleryicon from './Extensionsandthumbnails/P7ExtGalleryCover.p
 import Unknownextgalleryicon from './Neublamod/Unknownextgallery.svg';
 import neublamodicon from './Neublamod/Nbmodsmall.svg';
 import vercelapiicon from './Extension images/Vercelapi.png';
+import YTmusic from './Extension images/YouTubeMusic.png';
 
 //gaiamod
 import gaiaGPTThumb from './gaiamod/GaiaGPT.png';
@@ -830,6 +831,18 @@ const menuItems = [
 	    featured: true,
 	    tags: ['neublamod'],
         extDeveloper: 'Kyle'
+	},
+	{   
+		name: 'YouTube Music Player',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/More/youtube-music-player.js',
+	    iconURL: YTmusic,
+		description: 'Search and play YouTube songs using the YouTube Data API v3. Pairs best with SharkPools YouTube Operations extension.',
+	    customInsetColor: '#FF0000',
+        insetIconURL: require('../Extension images/YouTubeMusiclcon.png'),
+	    featured: true,
+	    tags: ['neublamod', 'noisemaker'],
+		extDeveloper: 'Kyle',
+        collaborator: 'YouTube'
 	},
 	{     //potentiamod
         name: 'PotentiaMod Extra Blocks',
