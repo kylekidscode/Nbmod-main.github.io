@@ -136,6 +136,11 @@ const isTrustedExtensionOrigin = url => (
 	url.startsWith('https://surv.is-a.dev/survs-gallery/') ||
 	url.startsWith('https://raw.githubusercontent.com/kylekidscode') ||
 	url.startsWith('https://raw.githubusercontent.com/GabsTheCuriousKid')
+	
+    /* dont uncomment this it makes most extensions count as trusted even untrusted extensions
+	url.startsWith('https://raw.githubusercontent.com')
+    url.startsWith('https://sdmntprcentralus.oaiusercontent.com/files')
+	*/
    
     
 
