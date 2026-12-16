@@ -47,6 +47,8 @@ export default [
     { tag: 'jokes', intlLabel: messages.jokes },
     { tag: 'ai', intlLabel: messages.ai },
     { tag: 'iot', intlLabel: messages.iot },
+    { tag: 'time', intlLabel: messages.Time }
+    { tag: 'utility', intlLabel: messages.Utility }
     { tag: 'uncategorized', intlLabel: messages.uncategorized }
     { tag: 'divider2', intlLabel: messages.scratch, type: 'divider' },
 	{type: 'subtitle', intlLabel: "Other"},
