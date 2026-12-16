@@ -6735,7 +6735,7 @@ const menuItems = [
         extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Gandi%20ide/ScratchHub/Scratchhub.js',
         iconURL: ThreeIcon,
         credits: 'Dave Cleve',
-        tags: ['gandiide', 'programminglanguage'],
+        tags: ['gandiide'],
 		insetIconURL: ccwIcon,
         customInsetColor: '#1C1B25',
         description: 'Never considered to be such realistic',
