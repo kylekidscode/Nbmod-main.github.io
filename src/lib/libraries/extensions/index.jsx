@@ -755,7 +755,19 @@ const menuItems = [
         ),
         featured: true
 	},
-    {    // Neublamod
+	{     // Neublamod
+        name: 'NeublaMod Blocks',
+        extensionId: 'nbmod',
+        iconURL: require('../extensions/tw/nbmod.svg'),
+		customInsetColor: '#330044',
+        insetIconURL: neublamodicon,
+		isNew: true,
+        description: 'A collection of useful, NeublaMod-exclusive blocks.',
+        tags: ['neublamod'],
+        featured: true,
+        incompatibleWithScratch: true
+	},
+    {
         name: 'Vercel Api',
         extensionId: 'nb-vercelapi',
         iconURL: 'vercelapiicon',
