@@ -8113,8 +8113,7 @@ const menuItems = [
                 id="mw.turboshare.danvCloudDB.name"
             />
         ),
-        extensionId: 'danvCloudDB',
-        extensionURL: `${process.env.ROOT || '/'}static/turboshare-extensions/CloudDB.js`,
+        extensionId: 'https://aftercode-official.github.io/Aftercode-extensions/DANV/CloudDB.js',
         iconURL: turboshareCloudDBIcon,
         description: (
             <FormattedMessage
@@ -8134,8 +8133,7 @@ const menuItems = [
                 id="mw.turboshare.danvWowEconomy.name"
             />
         ),
-        extensionId: 'danvWowEconomy',
-        extensionURL: `${process.env.ROOT || '/'}static/turboshare-extensions/WOWEconomy.js`,
+        extensionId: 'https://raw.githubusercontent.com/Turbo-IDE/scratch-gui/2a03d4b3f3835bb03c3876d5a4bf6fb4e014f69e/TurboWS/Extensions/WOWEconomy.js',
         iconURL: turboshareWOWEconomyIcon,
         description: (
             <FormattedMessage
@@ -8155,8 +8153,7 @@ const menuItems = [
                 id="mw.turboshare.embedWindowsv2.name"
             />
         ),
-        extensionId: 'EmbedWindowsv2',
-        extensionURL: `${process.env.ROOT || '/'}static/turboshare-extensions/EmbedWindows.js`,
+        extensionId: 'https://raw.githubusercontent.com/Turbo-IDE/scratch-gui/2a03d4b3f3835bb03c3876d5a4bf6fb4e014f69e/TurboWS/Extensions/EmbedWindows.js',
         iconURL: turboshareEmbedWindowsIcon,
         description: (
             <FormattedMessage
@@ -8176,8 +8173,7 @@ const menuItems = [
                 id="mw.turboshare.turboforge.name"
             />
         ),
-        extensionId: 'turboforge',
-        extensionURL: `${process.env.ROOT || '/'}static/turboshare-extensions/TurboForge.js`,
+        extensionId: 'https://raw.githubusercontent.com/Turbo-IDE/scratch-gui/2a03d4b3f3835bb03c3876d5a4bf6fb4e014f69e/TurboWS/Extensions/TurboForge.js',
         iconURL: turboforgeBannerIcon,
         description: (
             <FormattedMessage
@@ -8197,8 +8193,7 @@ const menuItems = [
                 id="mw.turboshare.beabeaCodingAgent.name"
             />
         ),
-        extensionId: 'beabeaCodingAgent',
-        extensionURL: `${process.env.ROOT || '/'}static/turboshare-extensions/BeaBeaCodingAgent.js`,
+        extensionId: 'https://raw.githubusercontent.com/Turbo-IDE/scratch-gui/refs/heads/develop/TurboWS/Extensions/BeaBeaCodingAgent.js',
         iconURL: beabeaBannerIcon,
         description: (
             <FormattedMessage
