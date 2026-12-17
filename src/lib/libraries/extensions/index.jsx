@@ -11061,16 +11061,16 @@ const menuItems = [
         tags: ['othermods', 'library', 'disabled'],
 		disabled: true,
         featured: true
-  /*},
-    {
+    },
+  /*{
         name: "Espresso Extension Hub",
         iconURL: defaultExtensionIcon,
         href: 'https://extensions.espressoblocks.com',
         extensionId: 'special_espressoExtensionHub',
         description: 'Manage your extensions.',
         tags: ['othermods', 'library'],
-        featured: false */
-	},
+        featured: false
+	}, */
     {
         name: 'Survs Gallery',
         iconURL: defaultExtensionIcon,
