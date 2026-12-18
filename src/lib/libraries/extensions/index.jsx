@@ -4582,6 +4582,16 @@ const menuItems = [
         description: "get and post stuff, i guess.",
         featured: true,
 	},
+    {
+        name: 'Third Options Theory',
+        extensionId: 'https://raw.githubusercontent.com/Dinosaurmod/extensions/refs/heads/main/src/extensions/livetests_joke/third-options-theory.js',
+        tags: ['dinosaurmod', 'jokes'],
+        iconURL: 'https://dinosaurmod.github.io/extensions/8fa18edf798cc9083bea.png',
+		insetIconURL: dinosaurmodIcon,
+		customInsetColor: '#80f41a',
+        description: '[Beta] Play around with the new Vodee, Velorix and Flansh functions aswell as Pleccative numbers and K e i s!',
+        featured: true,
+	},
 	{    // snail ide
 		name: 'Rounding+',
         description: 'Expansion to the rounding blocks',
