@@ -825,7 +825,7 @@ const menuItems = [
 	},
 	{   
 		name: 'NeublaGpt',
-	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/NeublaGpt/neublagpt.js',
+	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/89d085baf5fd2642aaabcf851de54a8d74adbd28/static/Extensions/Nbmod/NeublaGpt/neublagpt.js',
 	    iconURL: require('../Extension images/NbGpt.png'),
 		description: "A NebulaMod modification of GaiaGPT / logise1123's Pang AI with more prompts.",
 	    customInsetColor: '#330044',
