@@ -10567,6 +10567,15 @@ const menuItems = [
         featured: true
 	},
 	{
+        name: 'BeepBox Player',
+        extensionId: 'https://ampmod.codeberg.page/extensions/8to16/ultrabox.js',
+        iconURL: 'https://ampmod.codeberg.page/extensions/images/8to16/ultrabox.svg',
+        tags: ['othermods'],
+        description: 'Play music made in BeepBox.',
+        credits: '8to16',
+        featured: true
+	},
+	{
         name: 'NumberBank 2.0',
         extensionId: 'numberbank',
         iconURL: numberbankicon,
