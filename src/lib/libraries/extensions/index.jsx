@@ -4563,6 +4563,17 @@ const menuItems = [
         credits: 'Some blocks from LilyMakesThings, MrIncredibleMaker'
 	},
     {
+        name: 'TurboBuilder Extension',
+        extensionId: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/legacy-extensions/turbobuilder.js',
+        iconURL: turboBuilderIcon,
+		insetIconURL: dinosaurmodIcon,
+		customInsetColor: '#80f41a',
+        description: 'Not alot of options yet. Create your own amazing extensions!',
+        tags: ['dinosaurmod'],
+        credits: 'MrIncredibleMaker',
+        featured: true,
+	},
+    {
         name: 'Numberblocks Extension',
         extensionId: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/extensions/numberblocks.js',
         iconURL: 'https://gabsthecuriouskid.github.io/DinosaurModExtensions/images/numberblocks.png',
