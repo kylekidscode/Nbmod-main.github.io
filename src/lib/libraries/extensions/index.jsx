@@ -8243,8 +8243,8 @@ const menuItems = [
         ),
         tags: ['othermods', 'ai'],
         featured: true	
-	},
-	{    // turbowarp plus 
+    },
+  /*{   // turbowarp plus 
         name: 'TurboWarp Title Menu',
         extensionId: 'https://raw.githubusercontent.com/kubohiroya/turbowarp-title-menu/refs/heads/main/dist/turbowarp-title-menu.js',
         iconURL: defaultExtensionIcon,
@@ -8683,7 +8683,7 @@ const menuItems = [
         customInsetColor: '#000000',
         tags: ['uncategorized'],
         extDeveloper: 'Hiroya Kubo.'
-	},
+	}, */
     {     // Lemon
         name: 'SQLSnap! Fileshare',
         extensionId: 'https://bludisanlemon.github.io/lemons-gallery/extensions/Bitter_130/SQLSnapFileshare.js',
@@ -10640,6 +10640,7 @@ const menuItems = [
         description: 'Read SmartCard IDm.',
         tags: ['othermods'],
         featured: true,
+		helpLink: 'https://mryslab.github.io/s3-extend/'
      },
 	 {
         name: 'OneGpio Arduino',
