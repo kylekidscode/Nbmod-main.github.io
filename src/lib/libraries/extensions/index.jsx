@@ -10643,7 +10643,7 @@ const menuItems = [
         tags: ['othermods', 'jokes'],
         featured: true,
 	},
-	{
+  /*{
         name: 'IFTTT Webhooks',
         extensionId: 'iftttWebhooks',
         collaborator: 'ogaworks',
@@ -10654,7 +10654,7 @@ const menuItems = [
         featured: true,
         internetConnectionRequired: true,
         bluetoothRequired: false,
-     },
+     }, */
 	 {
 		extensionId: 'pasorich',
         collaborator: 'con3office',
@@ -11520,7 +11520,7 @@ const hiddenExt = [
             extensionId: 'https://dde-ext-gallery.vercel.app/extensions/code/potatoExtension.js',
             iconURL: 'https://dde-ext-gallery.vercel.app/extensions/thumbnail/potatoExtension.svg',
             description: 'yummy potatoes 🥔',
-			tags: ['special', 'othermods', 'joke', 'dde'],
+			tags: ['special', 'othermods', 'jokes', 'dde'],
             credits: 'ddededodediamante',
             featured: true
 		},
