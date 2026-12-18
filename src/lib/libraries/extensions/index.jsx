@@ -555,8 +555,8 @@ import edubotConnectionSmallIconURL from "./edubot/edubot-small.svg";
 
 import IFTTTWebhooksIconURL from './iftttWebhooks/iftttWebhooks.png';
 import IFTTTWebhooksInsetIconURL from './iftttWebhooks/iftttWebhooks-small.png';
-import pasorichIconURL from './pasorich/pasorich_entry.png';
-import pasorichInsetIconURL from './pasorich/pasorich_inset.png';
+import pasorichImage from './pasorich/pasorich_entry.png';
+import pasorichInsetImage from './pasorich/pasorich_inset.png';
 
 import jikkoIconURL from "./jikko/jikko.png";
 import jikkoInsetIconURL from "./jikko/jikko-small.svg";
@@ -10630,19 +10630,25 @@ const menuItems = [
         featured: true,
         internetConnectionRequired: true,
         bluetoothRequired: false,
-	},
-	{
-        name: 'PaSoRich 2.0',
-        extensionId: 'pasorich',
-        collaborator: 'con3office',
-        iconURL: pasorichIconURL,
-        insetIconURL: pasorichInsetIconURL,
-        description: 'Read SmartCard IDm.',
-        tags: ['othermods'],
-        featured: true,
-		helpLink: 'https://mryslab.github.io/s3-extend/'
      },
 	 {
+		extensionId: 'pasorich',
+        collaborator: 'con3office',
+        iconURL: pasorichImage,
+        insetIconURL: pasorichInsetImage,
+        description: (
+            <FormattedMessage
+                defaultMessage="Read SmartCard's IDm."
+                description="Description for the 'PaSoRich' extension"
+                id="gui.extension.pasorich.description"
+            />
+        ),
+        internetConnectionRequired: false,
+        featured: true,
+        disabled: false,
+        helpLink: 'https://con3.com/sc2scratch/'
+    },
+	{
         name: 'OneGpio Arduino',
         extensionId: 'onegpioArduino',
         collaborator: 'Mr. Y\'s Lab',
