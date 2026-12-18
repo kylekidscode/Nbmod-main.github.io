@@ -843,7 +843,7 @@ const menuItems = [
 	    tags: ['neublamod', 'ai'],
         extDeveloper: 'Kyle'
 	},
-	{   
+  /*{   
 		name: 'Timers Expanded',
 	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Nb-mod-ExtensionsGallery/refs/heads/main/static/Extensions/Nbmod/Timersexpanded/timers.js',
 	    iconURL: require('../Extension images/Timersexpanded.jpg'),
@@ -853,7 +853,7 @@ const menuItems = [
 	    featured: true,
 	    tags: ['neublamod'],
         extDeveloper: 'Kyle'
-	},
+	}, */
 	{   
 		name: 'YouTube Music Player',
 	    extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/More/youtube-music-player.js',
@@ -1092,7 +1092,7 @@ const menuItems = [
        description: 'Stretch sprites horizontally or vertically.',
        iconURL: 'https://extensions.turbowarp.org/images/stretch.svg',
        credits: 'GarboMuffin and TheStarWorld',
-	   tags: ['turbowarp'],
+	   tags: ['turbowarp', 'graphics'],
        insetIconURL: turbowarpIcon,
        customInsetColor: '#ff4d4d',
 	   featured: true
@@ -1109,9 +1109,9 @@ const menuItems = [
         featured: true
     },
     {
-        name: 'Physics',
+        name: 'Box2D Physics',
         extensionId: 'https://extensions.turbowarp.org/box2d.js',
-        tags: ['turbowarp'],
+        tags: ['turbowarp', 'graphics'],
         extDeveloper: 'griffpatch',
         iconURL: griffpatchPhysicsThumb,
         insetIconURL: griffpatchPhysicsIcon,
@@ -1151,7 +1151,7 @@ const menuItems = [
     {
         name: 'Mouse Cursor',
         extensionId: 'https://extensions.turbowarp.org/cursor.js',
-        tags: ['turbowarp'],
+        tags: ['turbowarp', 'graphics'],
         insetIconURL: turbowarpIcon,
 		customInsetColor: '#ff4d4d',
         iconURL: 'https://extensions.turbowarp.org/images/cursor.png',
@@ -1260,7 +1260,7 @@ const menuItems = [
       description: 'Play sounds from URLs. Previously called \'Sound\'.',
       iconURL: 'https://extensions.turbowarp.org/images/sound.svg',
       credits: 'softed and GarboMuffin',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'noisemaker'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
@@ -1272,7 +1272,7 @@ const menuItems = [
         iconURL: 'https://extensions.turbowarp.org/images/Lily/Video.svg',
 		insetIconURL: turbowarpIcon,
 		customInsetColor: '#ff4d4d',
-        tags: ['turbowarp'],
+        tags: ['turbowarp', 'graphics'],
         description: 'Play videos from URLs.',
         featured: true
     },
@@ -1337,7 +1337,7 @@ const menuItems = [
       description: 'Replaced by Pen Plus V7.',
       iconURL: 'https://extensions.turbowarp.org/images/penplus.svg',
       credits: 'ObviousAlexC',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'graphics'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
@@ -1403,7 +1403,7 @@ const menuItems = [
       description: 'Expands upon the looks category, allowing you to show/hide, get costume data and edit SVG skins on sprites.',
       iconURL: 'https://extensions.turbowarp.org/images/Lily/LooksPlus.svg',
       credits: 'LilyMakesThings',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'graphics'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
@@ -1933,7 +1933,7 @@ const menuItems = [
       description: 'Blocks to compute lengths, angles, and areas in two dimensions.',
       iconURL: 'https://extensions.turbowarp.org/images/NOname-awa/graphics2d.svg',
       credits: 'NOname-awa',
-	  tags: ['turbowarp'],
+	  tags: ['turbowarp', 'graphics'],
       insetIconURL: turbowarpIcon,
       customInsetColor: '#ff4d4d',
 	  featured: true
