@@ -10539,6 +10539,15 @@ const menuItems = [
         credits: 'FurryR',
         featured: true
 	},
+  /*{
+        name: 'Variables Expansion',
+        extensionId: 'https://raw.githubusercontent.com/GabsTheCuriousKid/FirstExtension/refs/heads/main/legacy-extensions/variables-expansion.js',
+        iconURL: require('../Extensionsandthumbnails/VariablesExpansion.png'),
+        tags: ['othermods', 'categoryexpansion'],
+        description: '(old) Expansion of the variables category',
+        credits: 'Unknown',
+        featured: true
+	},  */
 	{
         name: 'Uk map',
         extensionId: 'scratch3-uk-map-extension',
@@ -10572,7 +10581,7 @@ const menuItems = [
 	{     // preloads & more
         name: 'Text To Numbers',
         extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/TextToNumbers.js',
-        collaborator: 'Minecraftcoast',
+        credits: 'Minecraftcoast',
         iconURL: 'https://cdn.phototourl.com/anon/2026-12-12-5e8c2cdc-71b5-4bdf-bb52-eca07ad7979f.png',
         description: 'Encode Text Into Numbers',
         tags: ['othermods'],
@@ -10581,7 +10590,7 @@ const menuItems = [
 	{
         name: 'Browser Utilitys',
         extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/BrowserUtilitys.js',
-        collaborator: 'Minecraftcoast',
+        credits: 'Minecraftcoast',
         iconURL: 'https://cdn.phototourl.com/anon/2026-12-12-55750a4e-304e-4625-a846-1833bef6a6ff.png',
         description: 'Open Tabs, Send Notifications And More',
         tags: ['othermods'],
@@ -10590,7 +10599,7 @@ const menuItems = [
 	{
         name: 'Random Utils (Minecraftcoast)',
         extensionId: 'https://raw.githubusercontent.com/kylekidscode/Extra/refs/heads/main/RandomUtils.js',
-        collaborator: 'Minecraftcoast',
+        credits: 'Minecraftcoast',
         iconURL: 'https://cdn.phototourl.com/anon/2026-12-13-184f4bf8-e793-444e-9429-93e4506471c9.png',
         description: 'Anything And Everything',
         tags: ['othermods'],
@@ -10599,7 +10608,7 @@ const menuItems = [
 	{
         name: 'THE vedal extension',
         extensionId: 'https://extensions.tutelmod.com/extensions/vedal789/vedal.js',
-        collaborator: 'vedal',
+        credits: 'vedal',
         iconURL: 'https://extensions.tutelmod.com/images/vedal789/vedal.avif',
         description: 'An extension that adds a single block that does the vedal, whatever that is. (Original code by JeremyGamer13)',
         tags: ['othermods', 'jokes'],
