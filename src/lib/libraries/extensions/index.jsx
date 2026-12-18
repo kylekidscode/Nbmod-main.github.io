@@ -555,6 +555,8 @@ import edubotConnectionSmallIconURL from "./edubot/edubot-small.svg";
 
 import IFTTTWebhooksIconURL from './iftttWebhooks/iftttWebhooks.png';
 import IFTTTWebhooksInsetIconURL from './iftttWebhooks/iftttWebhooks-small.png';
+import pasorichIconURL from './pasorich/pasorich_entry.png';
+import pasorichInsetIconURL from './pasorich/pasorich_inset.png';
 
 import jikkoIconURL from "./jikko/jikko.png";
 import jikkoInsetIconURL from "./jikko/jikko-small.svg";
@@ -10628,6 +10630,16 @@ const menuItems = [
         featured: true,
         internetConnectionRequired: true,
         bluetoothRequired: false,
+	},
+	{
+        name: 'PaSoRich 2.0',
+        extensionId: 'pasorich',
+        collaborator: 'con3office',
+        iconURL: pasorichIconURL,
+        insetIconURL: pasorichInsetIconURL,
+        description: 'Read SmartCard IDm.',
+        tags: ['othermods'],
+        featured: true,
      },
 	 {
         name: 'OneGpio Arduino',
