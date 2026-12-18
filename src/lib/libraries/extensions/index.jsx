@@ -773,6 +773,7 @@ const menuItems = [
 		isNew: true,
         description: 'A collection of useful, NeublaMod-exclusive blocks.',
         tags: ['neublamod'],
+		nbModRequired: true,
         featured: true,
         incompatibleWithScratch: true
 	},
