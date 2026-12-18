@@ -480,6 +480,7 @@ import obgalleryIcon from './gaiamod/OmniBlocks.svg';
 import capivaragalleryIcon from './CapivaraModExtGallery/capivaramodgallery.png';
 import capivaramodinsetIcon from './CapivaraModExtGallery/CapivaraModinseticon.png';
 
+import kylomodinsetIcon from './Extensionsandthumbnails/takeoverlogo.svg';
 
 import shareImage from "./share/share.svg";
 
@@ -11946,20 +11947,20 @@ if (IsLocal || IsLiveTests) {
             extensionId: 'jwKylomask',
             iconURL: jwKylomaskExtensionThumb,
             tags: ['penguinmod', 'jokes'],
-			insetIconURL: penguinmodIcon,
-		    customInsetColor: '#00c3ff',
+			insetIconURL: kylomodinsetIcon,
+		    customInsetColor: '##0000ff',
             description: 'Cool blocks that should be used in every project!',
             extDeveloper: 'KylomaskGamer',
             featured: true
-	  /*},
-		{
+	    },
+	  /*{
             name: 'CoreEx',
             extensionId: 'coreExample',
             iconURL: defaultExtensionIcon,
             tags: ['scratch', 'dev'],
             description: 'no description provided :(',
-            featured: false */
-        },
+            featured: false
+        }, */
         {
             name: 'p5.js',
             extensionId: 'https://snail-ide.js.org/p5.js',
