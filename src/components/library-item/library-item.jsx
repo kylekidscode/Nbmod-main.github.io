@@ -9,6 +9,7 @@ import classNames from 'classnames';
 
 import bluetoothIconURL from './bluetooth.svg';
 import internetConnectionIconURL from './internet-connection.svg';
+import Nbmod from './nb.svg';
 import shipGuyIconURL from './shipguy.svg';
 
 import favoritedFilledUrl from './favorite/filled.svg';
@@ -61,7 +62,7 @@ class LibraryItemComponent extends React.PureComponent {
                             />
                         </div>
                     ) : null}
-					{this.props.disabled ? (
+                    {this.props.disabled ? (
                         <div className={styles.disabledText}>
                             <FormattedMessage
                                 defaultMessage="Disabled"
@@ -70,14 +71,13 @@ class LibraryItemComponent extends React.PureComponent {
                             />
                         </div>
                     ) : null}
-					{this.props.isNew ? (
+                    {this.props.isNew ? (
                         <div className={styles.libraryItemNewBadge}>
-                             <FormattedMessage
+                            <FormattedMessage
                                 defaultMessage="New!"
                                 description="Label for extensions that are new"
                                 id="gui.extensionLibrary.newExtensions"
                             />
-                           
                         </div>
                     ) : null}
                     <img
@@ -105,7 +105,7 @@ class LibraryItemComponent extends React.PureComponent {
                     <div className={
                         styles.libraryItemInsetImageContainerNoBg
                     }
-                        style={{ backgroundColor: this.props.customInsetColor }}
+                    style={{backgroundColor: this.props.customInsetColor}}
                     >
                         <img
                             className={styles.libraryItemInsetImage}
@@ -164,43 +164,43 @@ class LibraryItemComponent extends React.PureComponent {
                     <span className={styles.libraryItemName}>{this.props.name}</span>
                     <br />
                     <span className={styles.featuredDescription}>{this.props.description}</span>
-					{(this.props.docsURI || this.props.samples) && (
-                    <div className={styles.extensionLinks}>
-                        {this.props.docsURI && (
-                            <a
-                                href={this.props.docsURI}
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                <FormattedMessage
-                                    defaultMessage="Documentation"
-                                    // eslint-disable-next-line max-len
-                                    description="Appears in the extension list. Links to additional extension documentation."
-                                    id="tw.documentation"
-                                />
-                            </a>
-                        )}
+                    {(this.props.docsURI || this.props.samples) && (
+                        <div className={styles.extensionLinks}>
+                            {this.props.docsURI && (
+                                <a
+                                    href={this.props.docsURI}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    <FormattedMessage
+                                        defaultMessage="Documentation"
+                                        // eslint-disable-next-line max-len
+                                        description="Appears in the extension list. Links to additional extension documentation."
+                                        id="tw.documentation"
+                                    />
+                                </a>
+                            )}
 
-                        {this.props.samples && (
-                            <a
-                                href={this.props.samples[0].href}
-                                target="_blank"
-                                rel="noreferrer"
-                            >
-                                <FormattedMessage
-                                    defaultMessage="Sample project"
-                                    // eslint-disable-next-line max-len
-                                    description="Appears in the extension list. Links to a sample project for an extension."
-                                    id="tw.sample"
-                                />
-                            </a>
-                        )}
-                    </div>
-                )}
+                            {this.props.samples && (
+                                <a
+                                    href={this.props.samples[0].href}
+                                    target="_blank"
+                                    rel="noreferrer"
+                                >
+                                    <FormattedMessage
+                                        defaultMessage="Sample project"
+                                        // eslint-disable-next-line max-len
+                                        description="Appears in the extension list. Links to a sample project for an extension."
+                                        id="tw.sample"
+                                    />
+                                </a>
+                            )}
+                        </div>
+                    )}
                     {this.props.custom && (
                         <>
                             <br />
-                            {this.props.extensionId.startsWith("data:") ? (
+                            {this.props.extensionId.startsWith('data:') ? (
                                 <span>
                                     {this.props._unsandboxed ?
                                         (
@@ -226,7 +226,7 @@ class LibraryItemComponent extends React.PureComponent {
                                     />
                                 </span>
                             )}
-                            {this.props.extensionId.startsWith("data:") ? (
+                            {this.props.extensionId.startsWith('data:') ? (
                                 <span className={styles.featuredDescription}>
                                     <FormattedMessage
                                         defaultMessage="Loaded from Text / File"
@@ -252,7 +252,7 @@ class LibraryItemComponent extends React.PureComponent {
                                 </span>
                             ) : (
                                 <a
-                                    target='_blank'
+                                    target="_blank"
                                     data-clearclick="true"
                                     href={this.props.extensionId}
                                     className={styles.featuredDescription}
@@ -267,6 +267,7 @@ class LibraryItemComponent extends React.PureComponent {
                     this.props.bluetoothRequired ||
                         this.props.internetConnectionRequired ||
                         this.props.gaiaModRequired ||
+                        this.props.nbModRequired ||
                         this.props.nfcRequired ||
                         this.props.packageRequired ||
                         this.props.usbConnectionRequired ||
@@ -278,39 +279,48 @@ class LibraryItemComponent extends React.PureComponent {
                         ? (
                             <div className={styles.featuredExtensionMetadata}>
                                 <div className={styles.featuredExtensionRequirement}>
-                                    {this.props.bluetoothRequired || this.props.internetConnectionRequired || this.props.gaiaModRequired || this.props.nfcRequired || this.props.packageRequired || this.props.usbConnectionRequired ? (
-                                        <div>
+                                    {this.props.bluetoothRequired ||
+                                        this.props.internetConnectionRequired ||
+                                        this.props.gaiaModRequired ||
+                                        this.props.nbModRequired ||
+                                        this.props.nfcRequired ||
+                                        this.props.packageRequired ||
+                                        this.props.usbConnectionRequired ? (
                                             <div>
-                                                <FormattedMessage
-                                                    defaultMessage="Requires"
-                                                    description="Label for extension hardware requirements"
-                                                    id="gui.extensionLibrary.requires"
-                                                />
+                                                <div>
+                                                    <FormattedMessage
+                                                        defaultMessage="Requires"
+                                                        description="Label for extension hardware requirements"
+                                                        id="gui.extensionLibrary.requires"
+                                                    />
+                                                </div>
+                                                <div
+                                                    className={styles.featuredExtensionMetadataDetail}
+                                                >
+                                                    {this.props.bluetoothRequired ? (
+                                                        <img src={bluetoothIconURL} />
+                                                    ) : null}
+                                                    {this.props.internetConnectionRequired ? (
+                                                        <img src={internetConnectionIconURL} />
+                                                    ) : null}
+                                                    {this.props.gaiaModRequired ? (
+                                                        <img src={shipGuyIconURL} />
+                                                    ) : null}
+                                                    {this.props.nbModRequired ? (
+                                                        <img src={Nbmod} />
+                                                    ) : null}
+                                                    {this.props.nfcRequired ? (
+                                                        <img src={nfcIconURL} />
+                                                    ) : null}
+                                                    {this.props.packageRequired ? (
+                                                        <img src={packagedIconURL} />
+                                                    ) : null}
+                                                    {this.props.usbConnectionRequired ? (
+                                                        <img src={usbConnectionIconURL} />
+                                                    ) : null}
+                                                </div>
                                             </div>
-                                            <div
-                                                className={styles.featuredExtensionMetadataDetail}
-                                            >
-                                                {this.props.bluetoothRequired ? (
-                                                    <img src={bluetoothIconURL} />
-                                                ) : null}
-                                                {this.props.internetConnectionRequired ? (
-                                                    <img src={internetConnectionIconURL} />
-                                                ) : null}
-												{this.props.gaiaModRequired ? (
-                                                    <img src={shipGuyIconURL} />
-                                                ) : null}
-												{this.props.nfcRequired ? (
-                                                    <img src={nfcIconURL} />
-                                                ) : null}
-												{this.props.packageRequired ? (
-                                                    <img src={packagedIconURL} />
-                                                ) : null}
-												{this.props.usbConnectionRequired ? (
-                                                    <img src={usbConnectionIconURL} />
-                                                ) : null}
-                                            </div>
-                                        </div>
-                                    ) : null}
+                                        ) : null}
                                 </div>
                                 <div className={styles.featuredExtensionCollaboration}>
                                     {this.props.collaborator ? (
@@ -366,7 +376,8 @@ class LibraryItemComponent extends React.PureComponent {
                                             <div>
                                                 <FormattedMessage
                                                     defaultMessage="event submission by"
-                                                    description="Text for crediting who made a submission for an event."
+                                                    description="Text for crediting who made a submission for 
+an event."
                                                     id="pm.libraryItem.eventSubmissionCredits"
                                                 />
                                             </div>
@@ -407,16 +418,16 @@ class LibraryItemComponent extends React.PureComponent {
                                     )) : null}
                                 </div>
                             </div>
-                        ) : null}
+                        ) : null
+                }
             </div>
         ) : (
             <Box
                 className={classNames(
-                    styles.libraryItem, {
-                    [styles.hidden]: this.props.hidden,
-                    [styles.libraryItemSound]: this.props.styleForSound,
-                    [styles.libraryItemNew]: this.props.isNew,
-                }
+                    styles.libraryItem,
+                    {
+                        [styles.hidden]: this.props.hidden
+                    }
                 )}
                 role="button"
                 tabIndex="0"
@@ -424,49 +435,34 @@ class LibraryItemComponent extends React.PureComponent {
                 onClick={this.props.onClick}
                 onFocus={this.props.onFocus}
                 onKeyPress={this.props.onKeyPress}
-                onMouseEnter={this.props.showPlayButton ? null : this.props.onMouseEnter}
-                onMouseLeave={this.props.showPlayButton ? null : this.props.onMouseLeave}
             >
-                {this.props.isNew && (
-                    <div className={styles.libraryItemNewBadge}>
-                        <FormattedMessage
-                            defaultMessage="New!"
-                            description="Badge text for new library items"
-                            id="pm.libraryItem.newItemBadge"
-                        />
-                    </div>
-                )}
-                {/* Layers of wrapping is to prevent layout thrashing on animation */}
-                <Box className={styles.libraryItemImageContainerWrapper}>
-                    <Box
-                        className={styles.libraryItemImageContainer}
-                        onMouseEnter={this.props.showPlayButton ? this.props.onMouseEnter : null}
-                        onMouseLeave={this.props.showPlayButton ? this.props.onMouseLeave : null}
+                {/* Layers of floating images */}
+                <div className={styles.libraryItemImageContainerWrapper}>
+                    <div
+                        className={classNames(
+                            styles.libraryItemImageContainer,
+                            {
+                                [styles.libraryItemFeatured]: this.props.featured
+                            }
+                        )}
                     >
                         <img
-                            className={classNames(
-                                styles.libraryItemImage, {
-                                [styles.libraryItemWaveform]: this.props.styleForSound
-                            }
-                            )}
+                            className={styles.libraryItemImage}
                             loading="lazy"
+                            draggable={false}
                             src={this.props.iconURL}
+                        />
+                    </div>
+                </div>
+                {this.props.insetIconURL ? (
+                    <div className={styles.libraryItemInsetImageContainer}>
+                        <img
+                            className={styles.libraryItemInsetImage}
+                            src={this.props.insetIconURL}
                             draggable={false}
                         />
-                        {this.props.overlayURL && (
-                            <img
-                                className={classNames(
-                                    styles.libraryItemImage, styles.libraryItemImageOverlay, {
-                                    [styles.libraryItemWaveform]: this.props.styleForSound
-                                }
-                                )}
-                                loading="lazy"
-                                src={this.props.overlayURL}
-                                draggable={false}
-                            />
-                        )}
-                    </Box>
-                </Box>
+                    </div>
+                ) : null}
                 {this.props.styleForSound ? (
                     <div className={styles.libraryItemSoundInfoContainer}>
                         <span className={classNames(styles.libraryItemName, styles.libraryItemSoundName)}>{this.props.name}</span>
@@ -477,14 +473,10 @@ class LibraryItemComponent extends React.PureComponent {
                 ) : (
                     <span className={styles.libraryItemName}>{this.props.name}</span>
                 )}
-                {this.props.showPlayButton ? (
+                {this.props.playPluck ? (
                     <PlayButton
-                        className={classNames({
-                            [styles.libraryItemSoundPlayButton]: this.props.styleForSound,
-                            [styles.libraryItemNewPlayButton]: this.props.isNew,
-                        })}
                         isPlaying={this.props.isPlaying}
-                        onPlay={this.props.onPlay}
+                        onClick={this.props.onPlay}
                         onStop={this.props.onStop}
                     />
                 ) : null}
@@ -492,102 +484,74 @@ class LibraryItemComponent extends React.PureComponent {
         );
     }
 }
-/* eslint-enable react/prefer-stateless-function */
-
 
 LibraryItemComponent.propTypes = {
-    intl: intlShape,
     bluetoothRequired: PropTypes.bool,
-    collaborator: PropTypes.oneOfType([
-        PropTypes.string,
-        PropTypes.node
-    ]),
-    credits: PropTypes.oneOfType([
-        PropTypes.string,
-        PropTypes.node
-    ]),
+    collaborator: PropTypes.string,
+    comingSoon: PropTypes.bool,
+    credits: PropTypes.string,
+    custom: PropTypes.bool,
+    customInsetColor: PropTypes.string,
+    deletable: PropTypes.bool,
+    disabled: PropTypes.bool,
     docsURI: PropTypes.string,
-    samples: PropTypes.arrayOf(PropTypes.shape({
-        href: PropTypes.string,
-        text: PropTypes.string
-    })),
-
-    twDeveloper: PropTypes.oneOfType([
-        PropTypes.string,
-        PropTypes.node
-    ]),
-    extDeveloper: PropTypes.oneOfType([
-        PropTypes.string,
-        PropTypes.node
-    ]),
-    eventSubmittor: PropTypes.oneOfType([
-        PropTypes.string,
-        PropTypes.node
-    ]),
-    extraLabels: PropTypes.arrayOf(
-        PropTypes.shape({
-            name: PropTypes.oneOfType([
-                PropTypes.string,
-                PropTypes.node
-            ]),
-            value: PropTypes.oneOfType([
-                PropTypes.string,
-                PropTypes.node
-            ]),
-        })
-    ),
     description: PropTypes.oneOfType([
         PropTypes.string,
         PropTypes.node
     ]),
-    disabled: PropTypes.bool,
-    comingSoon: PropTypes.bool,
+    eventSubmittor: PropTypes.string,
+    extDeveloper: PropTypes.string,
     extensionId: PropTypes.string,
+    extraLabels: PropTypes.arrayOf(PropTypes.shape({
+        name: PropTypes.string,
+        value: PropTypes.string
+    })),
+    favoritable: PropTypes.bool,
+    favorited: PropTypes.bool,
     featured: PropTypes.bool,
-    isNew: PropTypes.bool,
-    extensionNew: PropTypes.bool,
+    gaiaModRequired: PropTypes.bool,
     hidden: PropTypes.bool,
     iconURL: PropTypes.string,
-    overlayURL: PropTypes.string,
     insetIconURL: PropTypes.string,
-    styleForSound: PropTypes.bool,
-    soundType: PropTypes.string,
-    soundLength: PropTypes.number,
-    customInsetColor: PropTypes.string,
     internetConnectionRequired: PropTypes.bool,
-    gaiaModRequired: PropTypes.bool,
-    nfcRequired: PropTypes.bool,
-    packageRequired: PropTypes.bool,
-    usbConnectionRequired: PropTypes.bool,
+    isNew: PropTypes.bool,
     isPlaying: PropTypes.bool,
     name: PropTypes.oneOfType([
         PropTypes.string,
         PropTypes.node
     ]),
-    onBlur: PropTypes.func.isRequired,
-    onClick: PropTypes.func.isRequired,
-    onFocus: PropTypes.func.isRequired,
-    onKeyPress: PropTypes.func.isRequired,
-    onMouseEnter: PropTypes.func.isRequired,
-    onMouseLeave: PropTypes.func.isRequired,
-    onPlay: PropTypes.func.isRequired,
-    onStop: PropTypes.func.isRequired,
-    showPlayButton: PropTypes.bool,
-
-    favoritable: PropTypes.bool,
-    favorited: PropTypes.bool,
-    deletable: PropTypes.bool,
-    custom: PropTypes.bool,
-    onFavoriteClick: PropTypes.func,
+    nbModRequired: PropTypes.bool,
+    nfcRequired: PropTypes.bool,
+    onBlur: PropTypes.func,
+    onClick: PropTypes.func,
     onDeleteClick: PropTypes.func,
-    _id: PropTypes.string,
+    onFavoriteClick: PropTypes.func,
+    onFocus: PropTypes.func,
+    onKeyPress: PropTypes.func,
+    onPlay: PropTypes.func,
+    onStop: PropTypes.func,
+    packageRequired: PropTypes.bool,
+    playPluck: PropTypes.bool,
+    samples: PropTypes.arrayOf(PropTypes.shape({
+        href: PropTypes.string,
+        text: PropTypes.string
+    })),
+    soundLength: PropTypes.number,
+    soundType: PropTypes.string,
+    styleForSound: PropTypes.bool,
+    twDeveloper: PropTypes.string,
+    usbConnectionRequired: PropTypes.bool,
     _unsandboxed: PropTypes.bool
 };
 
 LibraryItemComponent.defaultProps = {
-    disabled: false,
-    comingSoon: false,
-    showPlayButton: false
+    bluetoothRequired: false,
+    gaiaModRequired: false,
+    internetConnectionRequired: false,
+    nbModRequired: false,
+    nfcRequired: false,
+    packageRequired: false,
+    usbConnectionRequired: false
 };
 
 export default LibraryItemComponent;
