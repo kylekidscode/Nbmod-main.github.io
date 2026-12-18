@@ -553,6 +553,9 @@ import edubotInsetIconURL from "./edubot/edubot-small.svg";
 import edubotConnectionIconURL from "./edubot/edubot-illustration.svg";
 import edubotConnectionSmallIconURL from "./edubot/edubot-small.svg";
 
+import IFTTTWebhooksIconURL from './iftttWebhooks/iftttWebhooks.png';
+import IFTTTWebhooksInsetIconURL from './iftttWebhooks/iftttWebhooks-small.png';
+
 import jikkoIconURL from "./jikko/jikko.png";
 import jikkoInsetIconURL from "./jikko/jikko-small.svg";
 import jikkoConnectionIconURL from "./jikko/jikko-illustration.svg";
@@ -10613,6 +10616,18 @@ const menuItems = [
         description: 'An extension that adds a single block that does the vedal, whatever that is. (Original code by JeremyGamer13)',
         tags: ['othermods', 'jokes'],
         featured: true,
+	},
+	{
+        name: 'IFTTT Webhooks',
+        extensionId: 'iftttWebhooks',
+        collaborator: 'ogaworks',
+        iconURL: IFTTTWebhooksIconURL,
+        insetIconURL: IFTTTWebhooksInsetIconURL,
+        description: 'Using the IFTTT webhooks in Scratch3.',
+        tags: ['othermods'],
+        featured: true,
+        internetConnectionRequired: true,
+        bluetoothRequired: false,
      },
 	 {
         name: 'OneGpio Arduino',
