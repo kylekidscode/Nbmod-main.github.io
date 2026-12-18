@@ -354,6 +354,9 @@ import PictoBloxStringInsetIconURL from './PictoBloxString/PictoBloxString-small
 import LppExtensionIcon from './lpp/banner.svg';
 import ukmapIcon from './Othermods/unitedkingdommap.jpg';
 
+import numberbankinset from 'numberbank/numberbank_inset.png';
+import numberbankicon from 'numberbank/numberbank_entry.png';
+
 //GvbvdxxMod2
 import NESEmuThumb from './nes_emulator/nes.svg';
 import NESInsetIcon from './nes_emulator/nes-small.svg';
@@ -10555,12 +10558,23 @@ const menuItems = [
 	},  */
 	{
         name: 'Uk map',
-        extensionId: 'scratch3-uk-map-extension',
+        extensionId: 'Uk map',
         iconURL: ukmapIcon,
         tags: ['othermods'],
         description: 'no description provided :(.',
         credits: 'Dalelane',
         featured: true
+	},
+	{
+        name: 'NumberBank 2.0',
+        extensionId: 'numberbank',
+        iconURL: numberbankicon,
+		insetIconURL: numberbankinset,
+        tags: ['othermods'],
+        description: 'Store value to cloud.',
+        credits: 'con3office',
+        featured: true,
+		internetConnectionRequired: true
 	 },
 	 {      name: (
         <FormattedMessage
